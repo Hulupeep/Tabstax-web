@@ -205,3 +205,4 @@ export { post as p201 } from "./find-out-before-you-retry";
 export { post as p202 } from "./skills-must-pass-the-journey";
 export { post as p203 } from "./hire-roles-not-bots";
 export { post as p204 } from "./persisted-intent-roles-that-run-every-night";
+export { post as p205 } from "./test-the-supervisors-blind-spots";
