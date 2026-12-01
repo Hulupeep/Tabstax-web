@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/hey`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/emergency`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/run-3-businesses`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.8 },
+    { url: `${baseUrl}/vision`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/for`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.7 },
     ...audiences.map((a) => ({ url: `${baseUrl}/for/${a.slug}`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.8 })),
     { url: `${baseUrl}/use-cases`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.9 },
