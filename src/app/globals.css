@@ -104,3 +104,34 @@ h1, h2, h3, h4, h5, h6 {
     width: auto;
   }
 }
+
+/* Dark values for .hs pages that opt in with .hs-auto-dark (tokens v4.1 dark). */
+@media (prefers-color-scheme: dark) {
+  .hs-auto-dark {
+    --color-page: #111419;
+    --color-card: #191d24;
+    --color-sunken: #15181e;
+    --color-ink: #e8ebf0;
+    --color-ink-2: #c9ced8;
+    --color-ink-3: #aab1bd;
+    --color-muted: #9aa3b2;
+    --color-subtle: #8b94a3;
+    --color-line: #2a303a;
+    --color-line-control: #39404c;
+    --color-line-empty: #4b5361;
+    --color-divider: #222730;
+    --color-accent: #7fa6ea;
+    --color-accent-strong: #a9c4f3;
+    --color-accent-soft: #1c2a44;
+    --color-accent-track: #2a3d60;
+    --color-neutral-soft: #232830;
+    --color-success: #4fb873;
+    --color-success-ink: #7fd19b;
+    --color-success-soft: #17301f;
+    --color-warn-ink: #e8b06a;
+    --color-warn-soft: #35270f;
+    --color-late: #f07a3a;
+    --color-late-ink: #f5a272;
+    --color-late-soft: #3a2010;
+  }
+}
