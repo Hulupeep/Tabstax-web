@@ -246,6 +246,10 @@ Agent Teams is the default execution model on Claude Code 4.6+. Detection is aut
 Deferrals: `.claude/.defer-journal` (scoped by J-ID with tracking issue).
 Baseline: `.specflow/baseline.json` (updated only on clean Tier 3 pass).
 
+### Article-only releases
+
+For a change limited to blog post modules and their catalog entries, keep the full test result visible. If the only failures are pre-existing use-case SEO title or description length checks, run the same suite on the exact base and compare the failed test names. Track identical SEO failures separately; they do not hold an article-only release. The article build, blog checks, route and metadata verification, and any required GitHub checks must still pass. New failures, unrelated failing checks and merge conflicts still block release. After merge, verify the live article URL and content before calling it published.
+
 ---
 
 ## Commands

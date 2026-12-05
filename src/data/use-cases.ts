@@ -46,7 +46,7 @@ export const useCases: UseCase[] = [
       "You're tweaking one last chart for Lighting Brothers when you realise the Zoom call with the Swedish Department of Education starts in five minutes. Two entirely different worlds — different docs, different dashboards, different people, different headspace.\n\nWithout HeyStax, you finish the deck, scramble for the Zoom link, try to remember where your Sweden notes live, close the wrong tabs, reopen others, and start the call already out of breath. With HeyStax, each client has its own Stax. You finish in the Lighting Brothers Stax, mark it done, then hit Open Stax for Sweden. Zoom opens. Agenda loads. Your prep notes appear. The Start Page even reminds you how to open the conversation.\n\nYou switch from one client universe to another in under ten seconds, with full confidence you haven't left anything behind. If a colleague joins the call, they can open the shared Stax and see the same agenda and research instantly.",
     staxPattern:
       '"Lighting Brothers – Q3 Analysis" / "Swedish Dept of Education – Pilot Call"',
-    seoTitle: "Tab Manager for Consultants | HeyStax",
+    seoTitle: "Tab Manager for Consultants",
     metaDescription:
       "Switch between client contexts in seconds. HeyStax gives consultants a dedicated browser workspace per client — no more tab chaos between calls.",
     keywords: [
@@ -84,7 +84,7 @@ export const useCases: UseCase[] = [
       "You have a Chrome extension you're building, a book you're editing, a small AI tool, a landing page experiment, and a client advisory gig. Your brain wants depth, but the setup cost of re-entering each project destroys your momentum.\n\nWithout HeyStax, you bounce between random tabs, lose the world-state of each project, and every return feels like starting from zero. With HeyStax, each project is a saveable, reloadable brain state. Open the Book Stax and your manuscript, references, and edit notes appear. The Start Page tells you exactly what to do next. You're not figuring out what to work on — you're continuing.\n\nHyperfocus becomes a weapon, not a liability. When your attention shifts, you close one Stax and open another. The context switch costs ten seconds instead of ten minutes. If you collaborate with an editor, dev, or designer, you share the relevant Stax and they step into the same world you operate in.",
     staxPattern:
       '"HeyStax MVP – Build" / "Book – Chapter 4 Editing" / "AI Tool – ClaimAlert Experiments"',
-    seoTitle: "Tab Manager for ADHD & Neurodivergent Builders | HeyStax",
+    seoTitle: "Tab Manager for ADHD & Neurodivergent Builders",
     metaDescription:
       "Stop losing context between projects. HeyStax saves each project as a reloadable brain state — perfect for ADHD creators juggling multiple parallel builds.",
     keywords: [
@@ -122,7 +122,7 @@ export const useCases: UseCase[] = [
       "You're deep in the NordicGrid Energy deal cycle. CRM pages, LinkedIn accounts for the champion and blockers, email chains, the proposal deck in progress, competitor pricing sheets, internal Slack threads, and discovery call recordings. Before every touchpoint, you have to reassemble the war room from memory.\n\nWith HeyStax, you create a single NordicGrid Deal Cycle Stax. All research, CRM, docs, and call recaps live in one persistent environment. Before the next call, you open the Stax and everything is instantly live — your notes about the last call front and center, the deck open on the right slide.\n\nThen you share the Stax internally. Pre-sales adds a technical FAQ tab. Your VP adds an exec summary draft. Marketing drops in a case study. You can even create a client-facing Stax with the proposal, ROI calculator, and implementation timeline. Every time you touch this account, you step into a fully loaded war room.",
     staxPattern:
       '"NordicGrid – Deal Cycle" / "NordicGrid – Shared Materials"',
-    seoTitle: "Browser Tab Manager for Enterprise Sales Reps | HeyStax",
+    seoTitle: "Browser Tab Manager for Enterprise Sales Reps",
     metaDescription:
       "Keep every deal's CRM pages, decks, and research in one shareable browser workspace. HeyStax gives sales reps a deal war room ready in one click.",
     keywords: [
@@ -159,7 +159,7 @@ export const useCases: UseCase[] = [
     content:
       "You run daily standup for Team Falcon. Your cockpit includes the Jira board in the exact column view you use, the sprint goal page, a filtered bug list, the CI/CD status page, and a short checklist for running standup.\n\nWithout HeyStax, when you're out sick, the team freestyles. Standup loses structure and new members are confused. With HeyStax, you create a Team Falcon Standup Stax with all the tabs saved and a Start Page walking through Step 1: revisit sprint goal, Step 2: yesterday/today/blockers, Step 3: check critical bugs.\n\nYou share the Stax with the whole team. On any morning, anyone can click the same link and get the board, the checklist, and priorities identically arranged. Your process becomes a system, not a personality.",
     staxPattern: '"Team Falcon – Standup Stax"',
-    seoTitle: "Shareable Standup Browser Kit for Scrum Masters | HeyStax",
+    seoTitle: "Shareable Standup Browser Kit for Scrum Masters",
     metaDescription:
       "Turn your standup process into a reusable kit anyone on the team can open. HeyStax lets Scrum Masters share a complete meeting environment in one link.",
     keywords: [
@@ -196,7 +196,7 @@ export const useCases: UseCase[] = [
     content:
       "You've got a child in school and the usual mess: school app, emails about trips and uniforms, payment links, a calendar of random one-off days, and a running checklist of things to remember for Thursday.\n\nWithout HeyStax, stuff slips. One parent carries all the mental load. You scramble the morning of the school play. With HeyStax, you create a School Admin Stax with the school portal, payment pages, a shared to-do doc, and the calendar in the right view. The Start Page lists next actions: pay for class trip by Friday, buy new tracksuit bottoms, note parent-teacher time slot.\n\nYou share this Stax with your co-parent. Either of you can open it and see everything that needs attention. Whoever acts ticks off the next action and updates the doc. On big days, you open the Stax and instantly see logistics instead of sweeping through old emails. The mental model of school admin becomes a shared workspace, not one person's overloaded memory.",
     staxPattern: '"Rory – School Admin (This Term)"',
-    seoTitle: "Shared School Admin Browser Workspace for Parents | HeyStax",
+    seoTitle: "Shared School Admin Browser Workspace for Parents",
     metaDescription:
       "Stop one parent carrying all the school mental load. HeyStax turns school admin into a shared browser workspace both co-parents can open and update.",
     keywords: [
@@ -234,7 +234,7 @@ export const useCases: UseCase[] = [
       "You run BrightPixel Studio. Your daily operating stack includes Xero for invoicing, the bank portal, Trello or Asana for project tracking, email, Figma, WhatsApp Web for client messages, and social media for leads.\n\nWithout HeyStax, every morning is a rebuild-ops-view exercise. You open things in random order, miss an invoice, forget which client is overdue, and lose half an hour to getting oriented. With HeyStax, you create a Daily Ops Stax with all core tools in one saved state and a Start Page sequence: check overdue invoices, review today's tasks, respond to client pings, ten minutes on lead gen.\n\nYou also have separate Client Stax for each project — each containing just the Figma, doc, and email thread for that client. When you switch clients, you close one Stax and open the other. Your brain doesn't have to drag context across. Running the business feels like opening Ops Mode and Client Mode on demand, not juggling spaghetti.",
     staxPattern:
       '"BrightPixel – Daily Ops" / "Client – Atlas Retail Website" / "Client – Nova Branding"',
-    seoTitle: "Browser Workspace for Small Business Owners | HeyStax",
+    seoTitle: "Browser Workspace for Small Business Owners",
     metaDescription:
       "Stop rebuilding your ops view every morning. HeyStax gives SME owners a Daily Ops Stax and per-client workspaces — open your day in one click.",
     keywords: [
@@ -272,7 +272,7 @@ export const useCases: UseCase[] = [
       "You're a manager in a big company. Calendar hell, Jira, Asana, internal tools, three dashboards, email, Teams or Slack, and docs for each project. Every meeting requires hunting: where are the notes, where's the dashboard, what did we decide last time?\n\nWith HeyStax, you have a Stax for each meeting and project. Weekly Leadership Meeting, Platform Revamp, Cost Optimisation — each with its agenda doc, notes, the right dashboard, relevant Jira board, and key email thread. Before a meeting, you open the Stax and by the time the video call connects, your tools and last notes are ready.\n\nBetween meetings, you close that Stax and open the next one. New dashboards, new notes, new context — instantly. You share each Stax with the project team so they join calls with the same context already open. You switch projects with the same ease you switch tabs, but the entire context comes along.",
     staxPattern:
       '"Team – Weekly Leadership Meeting" / "Project – Platform Revamp" / "Project – Cost Optimisation"',
-    seoTitle: "Tab Organiser for Corporate Managers in SaaS Tools | HeyStax",
+    seoTitle: "Tab Organiser for Corporate Managers in SaaS Tools",
     metaDescription:
       "Stop hunting for notes and dashboards before every meeting. HeyStax gives corporate managers a per-project browser workspace ready before Zoom connects.",
     keywords: [
@@ -309,7 +309,7 @@ export const useCases: UseCase[] = [
     content:
       "PagerDuty goes off. For this type of incident, you need Grafana or Datadog dashboards, logs, the deployment pipeline, feature flag console, the runbook, and the incident Slack channel.\n\nWithout HeyStax, you burn five to ten minutes spinning everything up and pasting links around. With HeyStax, you already have a P1 Web Latency Stax prepared: all relevant dashboards with the right filters, the runbook opened at the exact section, the CI/CD panel, and the comms channel.\n\nYou hit Open Stax and you're in the cockpit. You share that Stax in the incident channel. On-call devs and managers click the same link. Everyone instantly sees the same dashboards and runbook instructions — no \"please share link?\" spam. Context switching from regular work to incident mode is a single action, not an adrenaline-fuelled scavenger hunt.",
     staxPattern: '"P1 – Web Latency / Errors"',
-    seoTitle: "Incident Response Browser Workspace for DevOps | HeyStax",
+    seoTitle: "Incident Response Browser Workspace for DevOps",
     metaDescription:
       "Stop burning 10 minutes spinning up dashboards during a P1. HeyStax gives DevOps teams a pre-built incident cockpit ready to share in one click.",
     keywords: [
@@ -346,9 +346,9 @@ export const useCases: UseCase[] = [
     content:
       "There's a gas leak reported in a residential area. You need a live map, utility provider dashboard, weather data, emergency call feed, evacuation procedures, press release template, and internal comms platform.\n\nWithout HeyStax, you're firing links to fire brigade, police, utilities, and press office separately. Everyone builds their own tab mess. With HeyStax, you have an Incident Gas Leak Stax ready with all core tools, maps, and procedures. The Start Page has a step list: confirm leak location and radius, trigger evacuation, notify media with pre-approved template.\n\nYou share that Stax link with fire and emergency responders, the utility operator, press officer, and city leadership. Each stakeholder opens one link and gets the same operational picture. You're not just sending links — you're distributing a ready-made command environment.",
     staxPattern: '"Incident – Gas Leak (Zone A)"',
-    seoTitle: "Shared Command Environment for Emergency Managers | HeyStax",
+    seoTitle: "Shared Command Environment for Emergency Managers",
     metaDescription:
-      "Distribute a ready-made operational picture to fire, police, and utilities in one link. HeyStax gives emergency managers a shareable command browser workspace.",
+      "Keep incident maps, protocols and partner links together in a browser workspace for emergency coordination.",
     keywords: [
       "emergency manager browser workspace",
       "incident command tab organiser",
@@ -383,7 +383,7 @@ export const useCases: UseCase[] = [
     content:
       "It's tax time. You've got the Revenue portal, bank statements, expense tracking sheet, pension docs, receipts in Drive, and an email thread with your accountant.\n\nWithout HeyStax, you re-open these every time you work on taxes, then lose them, then forward random info to your accountant. With HeyStax, you make a Tax Prep Stax with all relevant portals and docs. The Start Page lists next actions: upload missing receipts, check health expenses eligibility, confirm pension contributions total.\n\nEvery time you give it twenty minutes, you open that one Stax, continue from the next action, and nothing gets lost. Then you share the Stax with your accountant. They open it and see the same portals, docs, and structure. They can say \"log into this, click that, check this\" while knowing exactly what's on your screen. Tax prep becomes a guided workflow with a shared cockpit, not miscellaneous chaos.",
     staxPattern: '"2024 – Tax Prep"',
-    seoTitle: "Browser Workspace for Tax Prep With Your Accountant | HeyStax",
+    seoTitle: "Tax Prep Workspace for You and Your Accountant",
     metaDescription:
       "Stop re-opening portals every time you give tax 20 minutes. HeyStax organises your tax documents and shares a guided workspace with your accountant.",
     keywords: [
@@ -422,7 +422,7 @@ export const useCases: UseCase[] = [
       "You're a PM with three active streams: Onboarding 2.0, Billing Revamp, and the SLA Feature. Each lives in a completely different mental universe — different Figma flows, different PRDs, different dashboards, different stakeholders.\n\nWithout HeyStax, you alt-tab like a maniac between meetings, sounding like you're remembering rather than leading. With HeyStax, each stream gets its own Stax with the right docs, pre-filtered dashboards, and a Start Page listing last decisions and next actions. You close the Onboarding Stax and open Billing. The PRD opens, the finance feedback doc is right there, and your own note reminds you what to open with.\n\nYou share each Stax with the relevant squad. When you say \"let's open the Billing Stax,\" everyone is literally staring at the same context. You drop into the stakeholder review already in their world.",
     staxPattern:
       '"PM – Onboarding 2.0" / "PM – Billing Revamp" / "PM – SLA Feature"',
-    seoTitle: "Browser Workspace for Product Managers Across Streams | HeyStax",
+    seoTitle: "Browser Workspaces for Product Managers",
     metaDescription:
       "Rehydrate a full product context in the gap between meetings. HeyStax gives PMs a per-stream browser workspace with last decisions and next actions ready.",
     keywords: [
@@ -460,7 +460,7 @@ export const useCases: UseCase[] = [
       "At 1pm you're doing a compliance-focused demo for a bank. At 3pm a developer-focused deep dive for a startup. Same product, utterly different angles. The bank needs the locked-down demo tenant, compliance dashboard, audit logs, and security FAQ. The startup needs the sandbox, API docs, code examples, and live logs.\n\nWithout HeyStax, you're constantly reconfiguring your browser, logging into different tenants, hunting for the right docs, and praying you don't show the wrong environment. With HeyStax, you build two separate worlds: one for the bank demo and one for the developer deep dive. Each includes pre-authenticated environments, tailored slide decks, and a Start Page with a scripted demo flow.\n\nAt 12:55 you open the Bank Demo Stax. Everything is ready. At 2:55 you close it and open the Developer Stax. New tenant, new docs, new script. You share each Stax with the AE and product lead so they can review the flow without a sync meeting. You walk into each demo like you built the product for them.",
     staxPattern:
       '"Demo – Bank / Compliance (ACB Bank)" / "Demo – Developer Deep Dive (LaunchCraft)"',
-    seoTitle: "Browser Workspace for Sales Engineers Running Multiple Demos | HeyStax",
+    seoTitle: "Browser Workspaces for Sales Demos",
     metaDescription:
       "Run a compliance demo and a developer deep dive in the same afternoon without mixing environments. HeyStax keeps each demo world separate and ready.",
     keywords: [
@@ -498,7 +498,7 @@ export const useCases: UseCase[] = [
       "It's Renewal Day. At 10:00 you have a QBR with a happy, expanding account — usage dashboard glowing green, NPS quotes, upsell deck. At 11:00 you have a tense call with a renewal-risk customer — dropping logins, spiking support tickets, a quiet executive sponsor.\n\nWithout HeyStax, you carry the emotional residue of the first call into the second. Your tabs bleed together. You keep almost sharing the wrong deck. With HeyStax, each account gets its own Stax with pre-filtered dashboards, support history, the right deck, and a Start Page setting the emotional posture: \"Lead with wins, then expansion path\" for the happy account, \"Start by listening; mirror their concerns; offer adoption plan\" for the at-risk one.\n\nWhen you finish the happy QBR, you close that entire emotional context and open the Atlas Stax. Your brain reads your own note: \"This call is about empathy and rescue, not selling.\" You show up with the right posture for each account.",
     staxPattern:
       '"CS – QBR: Brightwave Media (Happy)" / "CS – Renewal Risk: Atlas Freight"',
-    seoTitle: "Browser Workspace for Customer Success Managers on Renewal Day | HeyStax",
+    seoTitle: "Renewal Workspaces for Customer Success Teams",
     metaDescription:
       "Show up with the right posture for every account. HeyStax gives CSMs a per-customer browser workspace with dashboards, history, and an emotional primer.",
     keywords: [
@@ -536,9 +536,9 @@ export const useCases: UseCase[] = [
       "It's 9:30. Slack pings: the COO wants weekly active users before 11, the CMO wants signup breakdowns by channel, and the Head of Product wants an early read on churn for new pricing. Each question hits a different table, different dashboard, different story.\n\nWithout HeyStax, you open twelve tabs, drown in queries, and by the time you answer the first, you've forgotten what the second was about. With HeyStax, you create a Stax for each request: COO WAU Request, CMO Channel Performance, Pricing Churn Read. Each holds the relevant dashboard, SQL editor with saved query, the spec or context doc, the Slack thread with the request, and a Start Page capturing what the answer needs to say in one sentence.\n\nYou time-box twenty-five minutes each. Open COO Stax, answer the question, paste chart and summary. Close, open CMO Stax — different world, different filters, clean mental shift. You're not juggling queries in your head; you're stepping into three well-defined investigations.",
     staxPattern:
       '"Analytics – COO WAU Request" / "Analytics – CMO Channel Performance" / "Analytics – Pricing Churn Read"',
-    seoTitle: "Browser Workspace for Data Analysts Juggling Exec Requests | HeyStax",
+    seoTitle: "Browser Workspaces for Data Analysts",
     metaDescription:
-      "Answer three exec questions without losing context between them. HeyStax gives analysts a separate browser workspace per investigation with the right dashboard and query saved.",
+      "Save the right dashboard, query and notes in a separate workspace for each executive request so you can resume the investigation.",
     keywords: [
       "data analyst browser workspace",
       "analytics tab organiser",
@@ -574,7 +574,7 @@ export const useCases: UseCase[] = [
       "Morning fires: you're trying to finish the board deck, engineering pings about a production bug, a big prospect wants updated pricing, and you're supposed to be drafting a hiring plan. Everything is urgent. Everything is fragmented.\n\nWithout HeyStax, your browser becomes a junk drawer: Notion, Slides, Stripe, Slack, Jira, Google Sheets, Gmail, all on top of each other. With HeyStax, you slice your day into four Stax: Board Pack Prep, Production Bug, Prospect Pricing, and Hiring Plan. Each has only the relevant tabs and a Start Page with the clear goal and one to three next moves.\n\nYou share Board Pack with your CFO, Bug Stax with your eng lead, Prospect Pricing with sales. Then you work in time blocks: sixty minutes in Board Pack Stax, thirty in Bug Stax, thirty in Prospect Stax, forty-five in Hiring Stax. Each time you switch, you close one world and open the next, rebooting fully instead of context-leaking across.",
     staxPattern:
       '"Founder – Board Pack Prep" / "Founder – Fire: Production Bug 4819" / "Founder – Prospect Pricing (Acme)" / "Founder – Hiring Plan Q3"',
-    seoTitle: "Browser Workspace for Startup Founders Managing Chaos | HeyStax",
+    seoTitle: "Browser Workspaces for Startup Founders",
     metaDescription:
       "Slice your day into focused Stax for board prep, fires, and hiring. HeyStax helps founders time-block without losing context between urgent priorities.",
     keywords: [
@@ -612,9 +612,9 @@ export const useCases: UseCase[] = [
       "You just finished writing a postmortem for a nasty incident. In ten minutes, you're leading the weekly reliability review. The postmortem world is incident tickets, logs, timeline docs, and runbook links. The reliability world is SLO dashboards, error budgets, upcoming risky changes, and capacity planning.\n\nWithout HeyStax, you finish the postmortem surrounded by emotional debris and scary graphs, then try to spin up reliability dashboards while Slack pings about something else. You drag the mood of fighting a fire into what should be a cool-headed review. With HeyStax, each has its own Stax with different dashboards, docs, and goals. The Postmortem Start Page says \"Write root cause summary in human language; capture three action items max.\" The Reliability Start Page says \"Look at SLO burn-down, identify top two violators, assign owners.\"\n\nAt the end of the postmortem, you literally close that world. Open Reliability Stax. Fresh dashboards, fresh framing, fresh tone. You feel the difference in your body.",
     staxPattern:
       '"SRE – Incident #742 Postmortem" / "SRE – Weekly Reliability Review"',
-    seoTitle: "Browser Tool for SREs Switching Between Postmortem and Reliability Review | HeyStax",
+    seoTitle: "SRE Workspaces for Incidents and Reliability",
     metaDescription:
-      "Close the incident world before opening the reliability review. HeyStax gives SREs separate browser workspaces with the right dashboards and emotional framing.",
+      "Keep postmortem notes apart from reliability review dashboards, with a browser workspace for each job.",
     keywords: [
       "SRE browser workspace tool",
       "postmortem tab organiser",
@@ -650,9 +650,9 @@ export const useCases: UseCase[] = [
       "You're the emergency manager for a city. You've been deep in the gas leak incident for two hours: utility dashboards, local maps, evacuation zones, police and fire updates. An hour later you're due in a planning call about a storm system coming this weekend. Different risk, different partners, different tools.\n\nWithout HeyStax, you leave gas leak tabs open, add weather and flood maps on top, and end up mentally half in the last crisis, glancing at the wrong map, mixing protocols. With HeyStax, you have a Gas Leak Stax and a Storm Alpha Stax. The gas leak world has utility dashboards, real-time maps, intake logs, and evacuation checklists. The storm world has weather service models, flood zone overlays, shelter capacity maps, and the public messaging plan.\n\nYou share Gas Leak Stax with field commanders and utility, Storm Alpha with city leadership, police, public works, and Red Cross. When it's time to switch, you close the gas leak Stax and open Storm Alpha. You're fully in anticipation and planning mode, not reacting.",
     staxPattern:
       '"Incident – Gas Leak (Zone A)" / "Preparedness – Storm Alpha Weekend"',
-    seoTitle: "Switch Between Active Incidents and Storm Planning | HeyStax",
+    seoTitle: "Switch Between Active Incidents and Storm Planning",
     metaDescription:
-      "Move from reacting to a gas leak to planning for a storm without mixing dashboards or protocols. HeyStax gives emergency managers separate operational cockpits.",
+      "Give gas leak response and storm planning separate workspaces so each opens with its own protocols and dashboards.",
     keywords: [
       "emergency manager incident browser tool",
       "multi-incident browser workspace",
@@ -688,9 +688,9 @@ export const useCases: UseCase[] = [
       "Your Tuesday: 11:00 is a delivery sync with Jira, capacity, and blockers. 12:00 is a market strategy review with analysis and competitor slides. 13:00 is an HR calibration meeting with performance docs and comp bands. Three completely different hats.\n\nWithout HeyStax, all three hats sit in one tab soup. You join the HR meeting with Jira and slide decks still open, stalling while you find the performance spreadsheet. With HeyStax, you build three Stax: Manager Delivery (Jira, metrics, action log), Strategy Review (market slides, competitive matrix, notes), and HR Calibration (people list, performance docs, HR policies).\n\nYou share each with the people in that specific meeting. Before each call you close the last world and open the next. By the time Zoom connects, your tools, notes, and frame of mind have already changed. You look like someone who walks in prepared to every room, not someone who is very busy.",
     staxPattern:
       '"Manager – Team Delivery" / "Manager – Strategy Review" / "Manager – HR Calibration"',
-    seoTitle: "Prep for Back-to-Back Different-Topic Meetings | HeyStax",
+    seoTitle: "Prep for Back-to-Back Different-Topic Meetings",
     metaDescription:
-      "Walk into every meeting prepared — delivery sync, strategy review, HR calibration. HeyStax gives corporate managers a separate browser workspace per meeting.",
+      "Keep meeting notes, agendas and reference links in separate workspaces for delivery, strategy and HR conversations.",
     keywords: [
       "corporate manager meeting prep browser",
       "back-to-back meetings tab organiser",
@@ -726,7 +726,7 @@ export const useCases: UseCase[] = [
       "You're running five usability sessions today. In between, you're trying to synthesize yesterday's sessions. Live session world: Zoom, prototype in Figma, research notes doc, script. Synthesis world: tagging board, thematic clusters, affinity diagram, summary report draft.\n\nWithout HeyStax, you end a session, promise yourself two minutes of synthesis, can't find the right doc, and then the next session starts with you still half in analysis mode. With HeyStax, you have two Stax: Live Sessions (meeting link, prototype, script, note-taking doc) and Synthesis (Miro affinity map, tagging sheet, report draft, stakeholder questions doc).\n\nYou share the Live Stax with observers so they can join and take notes without asking for links. You share Synthesis Stax with PM and designer so they can see the emerging picture. Between sessions, you close Live, open Synthesis, tag a few notes, then swap back. Your brain always knows \"I am here to run sessions\" or \"I am here to make sense,\" not both at once.",
     staxPattern:
       '"UXR – Live Sessions: Onboarding Study" / "UXR – Synthesis: Onboarding Study"',
-    seoTitle: "Browser Workspace for UX Researchers: Sessions and Synthesis | HeyStax",
+    seoTitle: "UX Research Workspaces for Sessions and Synthesis",
     metaDescription:
       "Switch between running usability sessions and synthesizing findings without losing your flow. HeyStax gives UX researchers two distinct browser modes.",
     keywords: [
@@ -763,7 +763,7 @@ export const useCases: UseCase[] = [
     content:
       "You're launching HeyStax Cloud Sync. The pieces: launch brief, landing page editor, email campaign in your ESP, social media calendar, paid ads dashboard, PR outreach list, Product Hunt page draft.\n\nWithout HeyStax, your browser becomes a graveyard of half-remembered tabs. You fix copy on the landing page, get distracted by ads performance, forget to update the email, lose the PR sheet. With HeyStax, you spin up a Launch Stax with all the tools and docs and a Start Page listing today's focus: finalize landing copy, schedule emails, prep Product Hunt draft.\n\nYou share the Stax with your founder for messaging alignment, designer for visuals, ads manager for campaigns, and PR helper for outreach. When anyone asks \"Where's the latest version?\" the answer is: \"Open the Launch Stax.\" You work in focused bursts, each time re-opening the Stax and continuing from the last completed action instead of re-assembling the launch in your head.",
     staxPattern: '"Launch – HeyStax Cloud Sync"',
-    seoTitle: "Browser Workspace for Marketing Leads Orchestrating a Launch | HeyStax",
+    seoTitle: "Launch Workspaces for Marketing Leads",
     metaDescription:
       "Stop losing copy edits, email drafts, and ad dashboards in a graveyard of tabs. HeyStax gives marketing leads a shared launch cockpit everyone can open.",
     keywords: [
@@ -802,9 +802,9 @@ export const useCases: UseCase[] = [
       "You run a tiny creative agency. Today: 09:00 brand review with Aurora Fitness, 10:00 landing page critique for Nova Fintech, 11:00 crisis call with Harbour Foods about an underperforming campaign. Each client has Figma files, email chains, metrics dashboards, shared folders, and random Looms.\n\nWithout HeyStax, you Frankenstein your morning: searching Gmail, digging through Slack for Figma links, opening the wrong dashboard. With HeyStax, you carve your day into three Stax, each with the Figma, docs, dashboards, last meeting notes, and a Start Page listing what happened last time and next actions for this call.\n\nYou share each Stax with your designer, copywriter, and account manager. When you say \"Open the Harbour Stax,\" the whole team lands in the same cockpit. You hang up with Aurora, close that world, hit Open Stax for Nova, and your brain snaps into a totally different brand, tone, and problem.",
     staxPattern:
       '"Client – Aurora Fitness (Brand)" / "Client – Nova Fintech (Landing Page)" / "Client – Harbour Foods (Crisis Review)"',
-    seoTitle: "Browser Workspace for Agency Founders With Multiple Clients | HeyStax",
+    seoTitle: "Client Workspaces for Agency Founders",
     metaDescription:
-      "Snap into a different brand and problem after every call. HeyStax gives small agency founders a per-client browser workspace with Figma, dashboards, and notes ready.",
+      "Give each agency client a workspace with the right designs, dashboards and notes ready for the next call.",
     keywords: [
       "agency founder browser workspace",
       "creative agency tab organiser",
@@ -840,7 +840,7 @@ export const useCases: UseCase[] = [
       "You're solo, building a SaaS. Today: fix a nasty auth bug, ship a small UI improvement, reply to support emails, prepare for a Product Hunt soft launch. Each is a separate mental canvas requiring different docs, tools, and mindset.\n\nWithout HeyStax, you open everything at once. You start debugging, an email comes in, you open support, forget your stack trace, bounce to the landing page, tweak copy, then remember the bug. With HeyStax, you create four worlds: Auth Bug, UI Polish, Support Inbox Triage, and Product Hunt Prep. Each has only the tabs needed for that task and a Start Page with the session goal and two to three next actions.\n\nYou share the Launch Stax with a friend helping with copy. You work in tight blocks, always switching by closing one Stax and opening another, not by adding new chaos to the same browser window.",
     staxPattern:
       '"Dev – Auth Bug #192" / "Dev – UI Polish (Dashboard Cards)" / "Support – Inbox Triage" / "Launch – Product Hunt Prep"',
-    seoTitle: "Browser Workspace for Solo Developers and Indie Hackers | HeyStax",
+    seoTitle: "Browser Workspaces for Solo Developers",
     metaDescription:
       "Stop bouncing between debugging, support, and launch prep in one tab soup. HeyStax gives indie hackers separate worlds for each mode of work.",
     keywords: [
@@ -878,9 +878,9 @@ export const useCases: UseCase[] = [
       "You're parked between appointments, juggling a morning of house viewings with a buyer, an afternoon valuation visit for a seller, and a follow-up negotiation call in between. The buyer context is shortlisted homes, maps, BER ratings, and notes on preferences. The seller context is comparables, valuation spreadsheets, and staging tips. The negotiation is offer history and email threads.\n\nWithout HeyStax, your phone browser is a mess of maps, listings, WhatsApp, email, and portals. You show up fumbling between tabs on a tiny screen, hoping you don't mix up properties. With HeyStax, you build a Stax for each context: buyer viewings, seller valuation, and negotiation.\n\nYou share the Buyer Stax with your assistant for real-time route adjustments and the Seller Stax with office admin to prep the valuation pack. Between appointments, you hit Open Stax for the next client and your brain is fully in seller mode or negotiation mode, not half remembering what street you're even on.",
     staxPattern:
       '"Buyer – The O\'Reillys (Viewings Today)" / "Seller – 14 Oakridge Drive (Valuation)" / "Negotiation – Apt 3C"',
-    seoTitle: "Browser Workspace for Real Estate Agents Between Appointments | HeyStax",
+    seoTitle: "Browser Workspaces for Real Estate Agents",
     metaDescription:
-      "Switch from buyer viewings to seller valuations to negotiation calls without mixing listings. HeyStax gives agents a per-context browser environment on the road.",
+      "Keep buyer viewings, seller valuations and negotiations in separate browser workspaces, with the right listings ready to open.",
     keywords: [
       "real estate agent browser workspace",
       "property agent tab organiser",
@@ -916,9 +916,9 @@ export const useCases: UseCase[] = [
       "You're in a GP clinic. 10:00 is a routine blood pressure check. 10:15 is an urgent review — the lab just flagged abnormal results on a patient from last week. 10:30 is a new patient you've never met. All three are different headspaces.\n\nWithout HeyStax, you rely on the EHR's clunky navigation, flipping between patients, reopening guidelines, scanning for labs. You rush into the urgent consult a bit behind emotionally and cognitively. With HeyStax, you set up a Morning List Stax with the EHR patient list, lab inbox, clinical guidelines, and note template. For the flagged patient, you create a dedicated Urgent Lab Review Stax with their record, previous visit notes, the relevant guideline, and your own note: \"At last visit discussed fatigue; no red flags then. Today focus on X, Y, Z.\"\n\nYou share the Clinic Stax with your nurse and admin so they prep rooms in sync. Before you enter the room for the urgent review, you glance at the Stax and walk in oriented, not reacting on the back foot.",
     staxPattern:
       '"Clinic – Morning List" / "Patient – Urgent Lab Review (ID: 4827)"',
-    seoTitle: "Browser Workspace for GPs Moving Between Patients and Lab Reviews | HeyStax",
+    seoTitle: "GP Workspaces for Consultations and Lab Results",
     metaDescription:
-      "Walk into an urgent consultation oriented, not reacting. HeyStax gives doctors a per-patient browser workspace with records, guidelines, and clinical notes ready.",
+      "Group links for consultations and lab reviews in separate browser workspaces, following your practice's information policies.",
     keywords: [
       "GP browser workspace tool",
       "doctor patient context switching browser",
@@ -954,9 +954,9 @@ export const useCases: UseCase[] = [
       "You teach at a secondary school. 09:00 is 3rd Year Maths, 10:00 is 5th Year Applied Maths, 11:00 is a parent-teacher meeting for a struggling student. Different prep, different resources, different emotional tone.\n\nWithout HeyStax, your browser is a mix of past papers, YouTube videos, worksheets, Google Classroom, and the school admin portal. You scramble between classes and desperately search for the student's record before the parent sits down. With HeyStax, you create a Stax for each class (containing lesson slides, past paper questions, LMS, and notes like \"Yesterday they struggled with step 2; slow down there\") and a Parent Meeting Stax with the student record, recent grades, behaviour notes, and a Start Page: \"Start with strengths. Discuss missing homework. End with a concrete plan.\"\n\nYou share the Parent Stax with the year head for alignment. You finish 3rd Year, close that Stax, open 5th Year — different level, different tone, everything ready. Before the parent arrives, you open the student's Stax and step fully into her story.",
     staxPattern:
       '"Class – 3rd Year Maths (Simultaneous Equations)" / "Class – 5th Year Applied Maths (Vectors)" / "Meeting – Parent of Aoife K."',
-    seoTitle: "Browser Workspace for Teachers With Back-to-Back Classes | HeyStax",
+    seoTitle: "Teacher Workspaces for Classes and Parent Meetings",
     metaDescription:
-      "Walk into a parent meeting fully briefed. HeyStax gives teachers a per-class browser workspace with lesson slides, LMS, and student notes ready before every bell.",
+      "Keep teaching materials and preparation links for classes and parent meetings in separate browser workspaces.",
     keywords: [
       "teacher browser workspace tool",
       "class prep tab organiser",
@@ -992,7 +992,7 @@ export const useCases: UseCase[] = [
       "You're organizing a mid-sized conference with three simultaneous tracks: sponsors (contracts, logo assets, invoicing), speakers (bios, talk titles, scheduling, AV needs), and venue (rooms, layouts, catering, tech).\n\nWithout HeyStax, your browser is a junkyard of Stripe, DocuSign, Google Sheets, deck mockups, speaker DM threads, and the venue portal. You join calls half-prepared. With HeyStax, you build three core Stax: Sponsors (tracker sheet, contract templates, email threads, asset folder), Speakers (spreadsheet, bio folders, program draft, scheduling tool), and Venue (portal, floorplans, catering menu, AV requirements).\n\nYou share Sponsors with your bizdev/finance helper, Speakers with your content co-owner, and Venue with your ops coordinator. When you have a sponsor call, you open Sponsor Stax and live in money, deliverables, and logos. When you hang up, you close it, open Speakers, and think about time slots and topics, not invoice terms.",
     staxPattern:
       '"Conf – Sponsors" / "Conf – Speakers & Program" / "Conf – Venue & Logistics"',
-    seoTitle: "Browser Workspace for Conference Organizers | HeyStax",
+    seoTitle: "Browser Workspace for Conference Organizers",
     metaDescription:
       "Keep sponsors, speakers, and venue logistics in totally separate browser environments. HeyStax gives conference organizers a shareable cockpit per track.",
     keywords: [
@@ -1030,9 +1030,9 @@ export const useCases: UseCase[] = [
       "You're shooting a wedding this weekend with three distinct phases: planning (shot list, schedule, family dynamics, locations), shooting (checklists, gear, timeline), and editing and delivery (Lightroom, culling, gallery, album design).\n\nWithout HeyStax, you plan in one mess of tabs, can't find the timeline the day before, and lose your own notes when editing. With HeyStax, you create three phase Stax for the wedding: Planning (client questionnaire, Pinterest board, shot list, planner's timeline), Shoot Day (timeline, shot list, family group combos, weather, map), and Editing (online gallery, culling tool, export presets, album layout, delivery email draft).\n\nYou share Planning Stax with the planner and couple so everyone agrees. You share Editing Stax with your retoucher so they see inspo, shot list, and delivery expectations. Your brain treats each phase like a different mode. HeyStax lets you switch modes with one click instead of reconstructing the wedding from memory.",
     staxPattern:
       '"Wedding – The Donnelly\'s (Planning)" / "Wedding – The Donnelly\'s (Shoot Day)" / "Wedding – The Donnelly\'s (Editing & Delivery)"',
-    seoTitle: "Browser Workspace for Wedding Photographers: Plan, Shoot, Edit | HeyStax",
+    seoTitle: "Wedding Photography Workspaces by Client",
     metaDescription:
-      "Switch between planning, shoot day, and editing mode with one click. HeyStax gives wedding photographers a phase-based browser workspace per client wedding.",
+      "Give each wedding a browser workspace for planning, shoot logistics and the editing queue.",
     keywords: [
       "wedding photographer browser workspace",
       "photography workflow tab organiser",
@@ -1068,9 +1068,9 @@ export const useCases: UseCase[] = [
       "You run a channel. Today: prep a new video, go live for a stream, edit a past stream into clips, schedule social posts. Each mode uses different tools: script and research tabs for prep, OBS and mod tools for live, video editor and thumbnail designer for post.\n\nWithout HeyStax, everything piles into one monstrous browser. You've got Twitter open while scripting, OBS while editing, your brain pinging between \"what's my hook?\" and \"is the bitrate okay?\" With HeyStax, you define three worlds: Video Prep (script, research, past videos, idea backlog), Live Stream (OBS, StreamElements, studio, mod tools, topic notes), and Editing (video editor, recording, timestamps, thumbnail editor, social caption doc).\n\nYou share Prep and Editing Stax with your editor and thumbnail designer. You share Live Stream Stax with your mods. Before going live, you close Prep, open Live, and you're in showrunner mode. After, you close Live, open Editing, and you're in \"what's the best sixty seconds?\" mode.",
     staxPattern:
       '"Creator – Video Prep" / "Creator – Live Stream: Q&A" / "Creator – Editing & Clips"',
-    seoTitle: "Browser Workspace for YouTubers and Streamers | HeyStax",
+    seoTitle: "Browser Workspace for YouTubers and Streamers",
     metaDescription:
-      "Switch between prep, live, and editing mode without OBS bleeding into your script. HeyStax gives content creators a separate browser world per production phase.",
+      "Keep scripts, streaming tools and editing links in separate browser workspaces for each stage of production.",
     keywords: [
       "YouTuber browser workspace tool",
       "streamer tab organiser",
@@ -1106,7 +1106,7 @@ export const useCases: UseCase[] = [
       "You're running a community program for an NGO with two overlapping worlds. Field reality: updates from local staff, WhatsApp photos, attendance spreadsheets, issues on the ground. Donor reality: logframes, KPIs, structured reports, deadlines.\n\nWithout HeyStax, donor report templates sit next to grainy WhatsApp images and half-translated messages. You flip between messy human detail and polished formal structure without any separation. With HeyStax, you build Field Ops (shared spreadsheets, messaging, incident tracker, staff meeting notes) and Donor Reporting (donor portal, report template, indicator definitions, past reports).\n\nYou share Field Ops Stax with field coordinators and Donor Stax with HQ and fundraising. When aligning with field staff, you open Field Stax and stay in \"truth on the ground\" mode. When crafting the report, you open Donor Stax and stay in \"translate this into logframe language\" mode without the noise.",
     staxPattern:
       '"Program – Field Ops (Youth Centre)" / "Program – Donor Reporting (Youth Centre)"',
-    seoTitle: "Browser Workspace for NGO Program Managers: Field and Donors | HeyStax",
+    seoTitle: "Browser Workspaces for NGO Programmes",
     metaDescription:
       "Flip between field reality and donor reporting without noise bleeding through. HeyStax gives NGO managers separate browser environments for each audience.",
     keywords: [
@@ -1143,9 +1143,9 @@ export const useCases: UseCase[] = [
     content:
       "You're running a full interview loop for a critical role: screening call, tech interview, hiring manager conversation, reference checks. For this candidate you need the ATS profile, CV, portfolio, GitHub, screening notes, interview feedback forms, email thread, hiring manager's requirements, and reference contacts.\n\nWithout HeyStax, you're hunting the candidate's profile before each step, digging through Gmail for their GitHub, reopening feedback form links, mixing up which manager wanted what. With HeyStax, you create a dedicated Candidate Stax with everything inside: ATS profile, CV, GitHub, requirements spreadsheet, scorecard links, email thread, reference contacts, and a Start Page with the timeline and next actions.\n\nYou share this Stax with the hiring manager and interview panel. Before any debrief, everyone opens the same Stax: same profile, same expectations, same feedback forms. You're not re-forwarding CVs or re-explaining context. You're all in the Sara K world together.",
     staxPattern: '"Candidate – Sara K (Staff Engineer)"',
-    seoTitle: "Browser Workspace for Recruiters Running Full Interview Loops | HeyStax",
+    seoTitle: "Candidate Workspaces for Recruiters",
     metaDescription:
-      "Stop hunting for the candidate's profile before every interview step. HeyStax gives recruiters a per-candidate browser workspace shared with the whole panel.",
+      "Keep the candidate profile, interview plan and panel notes together in a browser workspace for each hiring loop.",
     keywords: [
       "recruiter browser workspace tool",
       "interview loop tab organiser",
@@ -1182,9 +1182,9 @@ export const useCases: UseCase[] = [
       "It's Los Angeles, 3:20pm, 100 degrees. He's in his car outside the courthouse, laptop on the steering wheel, AC fighting for its life. In ten minutes he's in front of a judge on People v. Ramirez. Before that he was working on a plea negotiation and a bail review for two other cases. Each lives in its own mess of court docket, discovery PDFs, client meeting notes, DA emails, and motion drafts.\n\nWithout HeyStax, his browser is forty tabs deep. The motion draft is somewhere. The DA's last email is buried. He goes into court with \"good enough\" recall. With HeyStax, each case has its own Stax: the court portal, motion draft, DA email thread, client visit notes, relevant statute, and a Start Page with bold next actions like \"Argue for continuance if DA's offer unchanged\" and \"Bring up missing discovery from 03/14.\"\n\nHe shares the Ramirez Stax with his investigator and paralegal. They add witness statements and timeline docs. Sitting in the baking car, he opens Ramirez Stax and his notes remind him what the client wants. He walks in hot, but not scattered — his environment did the remembering for him.",
     staxPattern:
       '"Case – People v. Ramirez" / "Case – People v. Johnson (Plea)" / "Case – People v. Flores (Bail Review)"',
-    seoTitle: "Browser Workspace for Public Defenders Managing Multiple Cases | HeyStax",
+    seoTitle: "Case Workspaces for Public Defenders",
     metaDescription:
-      "Walk into court with notes and context ready — not scattered across 40 tabs. HeyStax gives public defenders a per-case browser workspace with the full record.",
+      "Organise research links and court preparation in a browser workspace for each case, following your office's access rules.",
     keywords: [
       "public defender browser workspace",
       "legal case tab organiser",
@@ -1220,7 +1220,7 @@ export const useCases: UseCase[] = [
       "She runs operations for a small manufacturing plant. Today: a machine on Line 3 is intermittently failing, a critical supplier shipment is delayed, and an external quality audit is happening this afternoon. Each involves different tools: factory floor dashboards, maintenance logs, SOPs, supplier portals, email threads, cost spreadsheets, audit checklists.\n\nWithout HeyStax, she drags everything into one chaotic browser. When the auditor asks for a specific record, she hunts frantically. With HeyStax, she builds three Stax: Line 3 Fault (live dashboard, maintenance ticket history, SOP, notes), Supplier Delay (purchase order, supplier portal, email, contingency planning), and Quality Audit (checklist, document index, certificates, non-conformance log).\n\nShe shares Line 3 Stax with the maintenance supervisor and Audit Stax with the QA lead. In the morning she focuses on Line 3, then closes it and opens Supplier Delay for a call with SteelCo. Before the audit, she opens Audit Stax and everything they'll ask for is one click away. She moves through the day as if each crisis has its own cockpit — because it does.",
     staxPattern:
       '"Ops – Line 3 Intermittent Fault" / "Ops – Supplier Delay: SteelCo" / "Ops – Quality Audit (Today)"',
-    seoTitle: "Browser Workspace for Manufacturing Ops Managers | HeyStax",
+    seoTitle: "Browser Workspace for Manufacturing Ops Managers",
     metaDescription:
       "Manage a factory floor fault, supplier delay, and quality audit without tab chaos. HeyStax gives ops managers a separate browser cockpit per crisis.",
     keywords: [
@@ -1258,9 +1258,9 @@ export const useCases: UseCase[] = [
       "He's in an edit suite working on a feature film rough cut for Director A and a punchy 90-second trailer for Brand B's campaign. The tools overlap but the worlds don't. The feature is long timeline, character arcs, director's notes, and continuity sheets. The trailer is brand guidelines, endcard requirements, legal lines, and media specs.\n\nWithout HeyStax, his browser is a tangle: script PDFs, Frame.io comments, two brand folders, music licensing pages. When Director A drops in on Zoom, he still has Brand B's style guide open. With HeyStax, he defines two Stax: Feature (script, scene breakdown, Frame.io comments, continuity notes, temp tracks) and Trailer (brand guidelines, asset folder, client feedback, legal disclaimers, placement specs).\n\nHe shares the Feature Stax with director and producer, who add reference clips. He shares Trailer Stax with the agency producer for briefs and specs. Morning: open Feature Stax, living in scenes and pacing. Afternoon: open Trailer Stax, living in punchy hooks and brand beats. Each world feels intact and self-contained.",
     staxPattern:
       '"Edit – Feature: Glass Harbor Rough Cut" / "Edit – Trailer: Brand B Spring Campaign"',
-    seoTitle: "Browser Workspace for Film Editors Working on Multiple Projects | HeyStax",
+    seoTitle: "Browser Workspaces for Film Editors",
     metaDescription:
-      "Keep a feature film and brand trailer in completely separate browser worlds. HeyStax gives film editors a per-project workspace with the right assets and notes.",
+      "Keep feature film and trailer assets, review notes and reference links in separate browser workspaces.",
     keywords: [
       "film editor browser workspace",
       "video editor tab organiser",
@@ -1296,9 +1296,9 @@ export const useCases: UseCase[] = [
       "She's the social worker covering a busy hospital ward, juggling three complicated discharges: an elderly patient going home alone with mobility issues, a young parent needing community mental health support, and a homeless patient requiring coordinated discharge to temporary accommodation.\n\nWithout HeyStax, her browser is a maze of portals, PDFs, and notes. She keeps six to ten tabs pinned and prays she doesn't close one accidentally. Each patient switch wastes time re-opening records and websites. With HeyStax, each case gets its own Stax: EHR open to that patient, relevant portals (home care, benefits, housing, mental health), notes doc summarizing family situation and MDT decisions, and a Start Page with key risks, agencies, and next actions.\n\nShe shares each Stax with the ward discharge coordinator. As she moves between cases, she closes one and opens the next, fully re-entering that patient's story and support network in seconds. She doesn't carry all three in short-term memory; HeyStax holds the complexity so she can be fully present in the conversation at hand.",
     staxPattern:
       '"Case – Mrs. O\'Shea (Mobility)" / "Case – Daniel M. (Mental Health)" / "Case – John Doe (Homeless Discharge)"',
-    seoTitle: "Browser Workspace for Hospital Social Workers Managing Discharges | HeyStax",
+    seoTitle: "Discharge Planning for Hospital Social Workers",
     metaDescription:
-      "Hold complex discharge cases in separate browser environments so you can be fully present with each patient. HeyStax reduces the cognitive load of social work.",
+      "Keep discharge checklists and approved resource links organised when switching between cases.",
     keywords: [
       "hospital social worker browser workspace",
       "discharge planning tab organiser",
@@ -1334,9 +1334,9 @@ export const useCases: UseCase[] = [
       "It's day two of a three-day music festival. The ops lead is balancing a minor security incident at one gate, a changing weather front threatening the main stage, and an artist whose flight is delayed. Tools include security incident logs, radio hub, weather radar, stage schedule, airline tracking, and artist liaison chat.\n\nWithout HeyStax, they click through tabs in a noisy operations cabin, trying to remember which window held the gate camera. Every new issue adds more noise. With HeyStax, they've created three Stax: Live Ops Cockpit (security live view, incident log, radio dashboard, site map), Weather Risk (detailed radar, forecast models, risk matrix, contingency plan), and Artist Logistics (airline tracking, travel details, agent messages, updated schedule).\n\nThey share Live Ops with security supervisors and medical, Weather Risk with stage managers and production, and Artist Logistics with the liaison team and booking manager. The whole team starts talking in shorthand: \"Check the Weather Stax; check the Artist Stax.\" As each problem heats up or cools down, they switch Stax and are 100% in that problem space.",
     staxPattern:
       '"Festival – Live Ops Cockpit" / "Festival – Weather Risk: Stage A" / "Festival – Artist Logistics: Day 2"',
-    seoTitle: "Browser Workspace for Festival Operations Leads | HeyStax",
+    seoTitle: "Browser Workspace for Festival Operations Leads",
     metaDescription:
-      "Manage security, weather risk, and artist logistics as separate browser cockpits during a live festival. HeyStax gives ops teams a shared command environment.",
+      "Give festival security, weather planning and artist logistics separate browser workspaces and share the relevant links with each team.",
     keywords: [
       "festival ops manager browser workspace",
       "live event tab organiser",
@@ -1372,9 +1372,9 @@ export const useCases: UseCase[] = [
       "She's HR in a 200-person company. Within three hours: prepare for a grievance meeting with an upset employee, get an offer letter out to a senior hire, and finalize a new hybrid work policy. Each uses different data sensitivities and emotional tones.\n\nWithout HeyStax, Gmail, HRIS, Google Docs, Slack, and a contract template are all open at once. She jumps from grievance notes to offer letter paragraphs to policy bullets without resetting. Easy to mis-send the wrong doc or carry the emotional weight across. With HeyStax, she defines three Stax: Grievance (case log, policy docs, emails, meeting notes, meeting plan: \"Listen first, clarify, summarise back\"), Offer (template, comp bands, candidate profile, email draft), and Policy (draft doc, legal review notes, FAQ, rollout plan).\n\nShe shares Grievance with HR director and legal, Policy with leadership, and a curated version of Offer with the hiring manager. When she moves from grievance prep to offer call, she closes the Grievance Stax — mentally closing that loop — and opens Offer. Her environment shifts to welcoming and clear instead of tense and investigative.",
     staxPattern:
       '"HR – Grievance: Case #2025-04" / "HR – Offer: Senior PM Candidate" / "HR – Policy: Hybrid Work Rollout"',
-    seoTitle: "Browser Workspace for HR Generalists Juggling Sensitive Tasks | HeyStax",
+    seoTitle: "Separate Browser Workspaces for HR Tasks",
     metaDescription:
-      "Separate a grievance meeting, an offer call, and a policy rollout into distinct browser environments. HeyStax prevents emotional and data bleed between HR tasks.",
+      "Keep grievance preparation, offer steps and policy rollout materials in separate workspaces for each HR task.",
     keywords: [
       "HR generalist browser workspace",
       "HR case management tab organiser",
@@ -1410,9 +1410,9 @@ export const useCases: UseCase[] = [
       "He's an equity analyst. This week three companies across three sectors are reporting earnings: CloudCo in tech, FreshFoods in consumer, RailTrans in industrials. Each story uses different KPIs, comps, and narratives.\n\nWithout HeyStax, his terminal windows and browser tabs are a tangle of PDFs, models, call transcripts, and competitor charts. He keeps reopening the wrong model. With HeyStax, each company gets its own Coverage Stax: model spreadsheet, last quarter's deck, today's deck PDF, live transcript, notes with key questions, and comps table.\n\nHe shares each Stax with his PM and associate. When it's CloudCo's call, he opens that Stax and his notes and model are exactly where he left them. Later he closes CloudCo and opens FreshFoods — new model, new comps, new thesis. His Start Page says: \"Focus on margin recovery and store count, not just top-line.\" He doesn't carry three theses in his working RAM; HeyStax loads one coverage universe at a time.",
     staxPattern:
       '"Coverage – CloudCo Earnings Q2" / "Coverage – FreshFoods Earnings Q2" / "Coverage – RailTrans Earnings Q2"',
-    seoTitle: "Browser Workspace for Equity Analysts on Earnings Week | HeyStax",
+    seoTitle: "Earnings Week Workspaces for Equity Analysts",
     metaDescription:
-      "Load one coverage universe at a time without mixing models or theses. HeyStax gives equity analysts a per-company browser workspace with the right deck, model, and notes.",
+      "Open the right earnings deck, model and research notes in a separate browser workspace for each company you cover.",
     keywords: [
       "equity analyst browser workspace",
       "earnings coverage tab organiser",
@@ -1448,9 +1448,9 @@ export const useCases: UseCase[] = [
       "She's working in a city planning office, deep in a new bus rapid transit corridor proposal, a controversial housing development under review, and a scheduled public consultation evening where both will get shouted about. Each needs GIS maps, traffic models, policy documents, developer submissions, and public feedback portals.\n\nWithout HeyStax, her browser is piled with shapefiles, PDFs, forms, and council minutes. She hops between transport, housing, and consultation logistics without ever feeling anchored. With HeyStax, she creates three Stax: Transit Corridor (route maps, environmental assessments, technical studies, funding options), Housing Development (site plans, developer proposal, objections, zoning regs), and Public Consultation (event agenda, slide deck, FAQ, feedback form builder).\n\nShe shares Transit with transport engineers, Housing with legal and councillors, and Consultation with comms and event staff. On consultation day, she closes Transit and Housing and opens only Consultation. Her machine, notes, and slides are all in \"listen and explain\" mode, not \"tweak the model\" mode.",
     staxPattern:
       '"Planning – Transit Corridor North-South" / "Planning – Housing Development: Elm Street" / "Planning – Public Consultation: June 18"',
-    seoTitle: "Browser Workspace for City Planners Managing Multiple Projects | HeyStax",
+    seoTitle: "Planning Workspaces for Transit and Housing",
     metaDescription:
-      "Keep transit, housing, and public consultation in separate browser environments. HeyStax gives city planners a per-project cockpit with the right GIS tools and docs.",
+      "Keep maps and project documents together in separate browser workspaces for transit, housing and public consultation.",
     keywords: [
       "city planner browser workspace",
       "urban planning tab organiser",
@@ -1486,9 +1486,9 @@ export const useCases: UseCase[] = [
       "He works for an advocacy org. Tomorrow there's a parliamentary committee hearing on a topic they care deeply about. He needs to prep three supportive lawmakers with tailored briefing packs, track opposition talking points, and coordinate media follow-up.\n\nWithout HeyStax, his browser is full of bill texts, amendments, op-eds, polling, and MP profiles. He copies and pastes into docs and emails, hoping not to send the wrong briefing to the wrong office. With HeyStax, he builds a Core Evidence Stax (bill text, amendments, research papers, polls) and a separate Briefing Stax for each MP — each containing that MP's profile and speeches, constituency data, a tailored one-page brief, and suggested questions.\n\nHe shares the Core Evidence Stax internally with his team. He shares each MP Stax with that MP's staffer — they open it and see suggested lines, supporting stats, and the local angle. On hearing day, he also has a Media Follow-up Stax with press lists, draft releases, and social copy. He swaps between them as the day unfolds, each world representing a different audience and frame.",
     staxPattern:
       '"Hearing – Core Evidence & Arguments" / "Briefing – MP A (Education)" / "Briefing – MP B (Economic)" / "Briefing – MP C (Constituency)"',
-    seoTitle: "Browser Workspace for Policy Lobbyists at Committee Hearings | HeyStax",
+    seoTitle: "Browser Workspaces for Committee Hearings",
     metaDescription:
-      "Send each lawmaker's staffer a tailored briefing Stax with their local angle and suggested questions. HeyStax replaces scatter-gun PDF emails with a shared context.",
+      "Gather sources, questions and local briefing notes in a browser workspace for each committee hearing.",
     keywords: [
       "policy lobbyist browser workspace",
       "parliamentary briefing tab organiser",
@@ -1524,9 +1524,9 @@ export const useCases: UseCase[] = [
       "You're a remote-first founder. In one afternoon: a second-call investor pitch, a final interview for a senior engineer, and an internal roadmap review with your team. Each room expects a different story from the same product.\n\nWithout HeyStax, you keep pitch deck, hiring scorecards, roadmap doc, and Miro board floating in one environment. You show the investor the wrong roadmap version, open the candidate's CV during the team review, fumble for the right doc. With HeyStax, you set up three Stax: Investor Pitch (deck, metrics dashboard, partner notes, email chain, Start Page: \"Hit why now plus traction early\"), Hiring (CV, GitHub, scorecard, structured questions, feedback form), and Roadmap Review (current roadmap, Miro, retro notes, feature backlog).\n\nYou share Investor Stax with your co-founder, Hiring with the panel, Roadmap with the product team. Before the investor call: open Investor Stax, brain in story-plus-numbers mode. After: close it, open Hiring, now in assess-alignment mode. Later: open Roadmap, trade-offs-plus-priorities mode. You come across as grounded and present because you're not hauling all three in memory at once.",
     staxPattern:
       '"Founder – Investor Pitch: Seed Round (Call 2)" / "Founder – Hiring: Senior Engineer Final" / "Founder – Roadmap Review Q3"',
-    seoTitle: "Browser Workspace for Remote Founders: Pitch, Hiring, Roadmap | HeyStax",
+    seoTitle: "Founder Workspaces for Pitches, Hiring and Roadmap",
     metaDescription:
-      "Walk into an investor pitch, final engineer interview, and team roadmap review prepared — all from separate browser worlds. HeyStax keeps each context clean.",
+      "Open a separate browser workspace for each founder task, from an investor pitch to an interview or roadmap review.",
     keywords: [
       "remote founder browser workspace",
       "investor pitch browser context tool",
@@ -1563,9 +1563,9 @@ export const useCases: UseCase[] = [
       "It's 7:45pm at an emergency vet clinic. A labrador with suspected bloat, a cat on fluids after a bad fall, a terrier waiting for stitches, and three anxious owners asking for updates. Your world is practice management software, lab results, imaging, drug dosage calculators, treatment protocols, and a whiteboard of who's where.\n\nWithout HeyStax, your browser is chaos: three patient records, Google tabs for dosages, imaging viewer, PDF protocols. You keep flicking between them, trying not to mix up conditions. With HeyStax, each case gets its own Stax (patient record, imaging, lab results, relevant protocol, structured next actions) plus a Shift Overview Stax.\n\nYou share each Case Stax with vet nurses and techs so they know what stage each patient is at. You share the Overview with reception for realistic owner updates. When you move from Max to Luna, you close Max's Stax and open Luna's. Your brain reloads the entire story: mechanism of injury, current vitals, owner's concerns. You bring clean attention into each treatment room, even in the chaos.",
     staxPattern:
       '"Case – Max (Labrador, Suspected GDV)" / "Case – Luna (Cat, Trauma)" / "Case – Milo (Terrier, Laceration)" / "Shift – ER Overview"',
-    seoTitle: "Browser Workspace for Emergency Vets Managing Multiple Cases | HeyStax",
+    seoTitle: "Case Workspaces for Emergency Vets",
     metaDescription:
-      "Bring clean attention into each treatment room during a chaotic ER shift. HeyStax gives emergency vets a per-patient browser workspace with the full case record.",
+      "Keep links and notes for emergency veterinary cases separate, with a browser workspace for each authorised case.",
     keywords: [
       "emergency vet browser workspace",
       "vet clinic tab organiser",
@@ -1601,9 +1601,9 @@ export const useCases: UseCase[] = [
       "You're in the airline ops center. A line of storms is rolling in. One flight is in a holding pattern, another needs a diversion airport, crew are nearing duty time limits, and passengers are missing connections. Your tools: flight tracking, weather radar, crew scheduling, airport ops dashboards, and internal chat.\n\nWithout HeyStax, you're juggling twenty tabs and three monitors, flipping between radar, flight details, Slack DMs, and an Excel with crew duty times. With HeyStax, you make a Storm Overview Stax (big-picture radar, affected flights list, airport capacity) and individual Flight Stax for each critical aircraft (live track, weather and diversion data, passenger loads, connections, notes on preferred diversion airports).\n\nYou share Storm Overview with the whole shift team and individual Flight Stax with ground ops at both airports. As priorities shift, you open and close Flight Stax like tabs of reality. When you step into AB123 world, everything you need for that flight — not the entire airline — is right there. You look calm because your environment is carrying the complexity.",
     staxPattern:
       '"Ops – Storm System Delta (Overview)" / "Flight – AB123 Diversion" / "Flight – CD456 Crew Duty Limit Risk"',
-    seoTitle: "Browser Workspace for Airline Ops Controllers During Storm Events | HeyStax",
+    seoTitle: "Airline Operations Workspaces for Storm Events",
     metaDescription:
-      "Manage storm diversions, crew duty limits, and passenger connections from separate browser cockpits. HeyStax helps airline ops controllers look calm under pressure.",
+      "Give diversion planning, crew scheduling and passenger connections separate workspaces for a storm operations shift.",
     keywords: [
       "airline ops controller browser workspace",
       "flight operations tab organiser",
@@ -1639,9 +1639,9 @@ export const useCases: UseCase[] = [
       "You're running a large construction site. The electricians are late and blocking the drywall crew, a steel delivery is due any minute, and there's a safety walk with the inspector this afternoon. Your life is Gantt charts, WhatsApp groups with subcontractors, delivery notes, email threads, and safety checklists.\n\nWithout HeyStax, you've got the schedule in one tab, supplier portal in another, safety PDFs buried somewhere, and three chat apps dinging. You react to whoever shouts loudest. With HeyStax, you define four Stax: Daily Control Room (schedule, site layout, issues sheet), Coordination (today's work area plan, messages with subs, photos), Steel Delivery (purchase order, logistics, timing), and Safety Walk (checklist, outstanding items, regs, method statements).\n\nYou share Coordination Stax with both subcontractors so they see the same drawings. You share Safety Stax with the safety officer and site manager. When it's time for the walk, you open Safety Stax and your checklist, old actions, and documents are ready. No rummaging through email while the inspector waits. Each Stax is like a scene: when you open it, you know who you're dealing with and what success looks like.",
     staxPattern:
       '"Site – Daily Control Room" / "Site – Electrical / Drywall Coordination" / "Site – Steel Delivery (Today)" / "Site – Safety Walk (Inspector)"',
-    seoTitle: "Browser Workspace for Construction Site Foremen | HeyStax",
+    seoTitle: "Browser Workspace for Construction Site Foremen",
     metaDescription:
-      "Manage subcontractors, deliveries, and a safety inspection without reacting to whoever shouts loudest. HeyStax gives construction foremen a per-task browser cockpit.",
+      "Keep subcontractor plans, delivery links and inspection checklists in distinct browser workspaces for the construction day.",
     keywords: [
       "construction foreman browser workspace",
       "site management tab organiser",
@@ -1677,9 +1677,9 @@ export const useCases: UseCase[] = [
       "You're a financial planner with back-to-back annual reviews. 09:00 is a couple nearing retirement. 10:00 is a young professional focused on aggressive growth. 11:00 is a business owner balancing company cash and personal wealth. They all need completely different conversations, numbers, and tone.\n\nWithout HeyStax, you pull up the wrong portfolio, blank on what stage of life they're in, and click through the CRM while they're on Zoom. With HeyStax, each client gets a Stax: portfolio dashboard, CRM notes, plan doc, risk profile, and a Start Page with the emotional opener (\"Open with how they feel about slowing down work\" for the couple, \"Revisit volatility; check if last dip spooked her\" for the young professional, \"Clarify business buffer vs personal investment\" for the business owner).\n\nYou share each Stax with your paraplanner to prep notes and follow-up tasks. After the 9:00 call, you close that entire life story and open the next. You're in \"single, career, growth\" headspace, not \"couple, security, legacy.\" Clients feel it. You're present, not generic.",
     staxPattern:
       '"Client – Mark & Lynda (Retirement Review)" / "Client – Priya (Growth & Risk)" / "Client – Alvarez Ltd. / Sofia (Business & Personal)"',
-    seoTitle: "Browser Workspace for Financial Planners Running Back-to-Back Reviews | HeyStax",
+    seoTitle: "Client Review Workspaces for Financial Planners",
     metaDescription:
-      "Show up fully present for each client — retirement couple, growth investor, business owner. HeyStax gives financial planners a per-client browser workspace with the right posture.",
+      "Prepare for each client review with a separate browser workspace for the relevant documents, projections and agenda.",
     keywords: [
       "financial planner browser workspace",
       "client review tab organiser",
@@ -1715,9 +1715,9 @@ export const useCases: UseCase[] = [
       "You DM three games: a gritty low-magic campaign on Tuesdays, a high-chaos meme-filled group on Thursdays, and a serious long-form story on Sundays. Each has world maps, NPCs, ongoing plots, player backstories, and encounter notes.\n\nWithout HeyStax, your browser has five D&D Beyond tabs, three map tools, fifteen name generator tabs, and session notes buried in Docs. You show up on Thursday remembering Tuesday's plot twist. With HeyStax, each campaign gets its own Stax: notes, character sheets, encounter builder, map, playlist, and a Start Page with tonight's agenda (\"Reveal the traitor in the guild\" for Greybridge, \"Lean into chaos; give them a ridiculous magic item\" for Goblin TikTok, \"Advance the war; show consequences of last session's choice\" for Iron Dominion).\n\nYou share each Stax with your players so they can see the map, recap, and key NPCs. Before each session, you open the right Stax and instantly re-enter that world — tone, stakes, threads. Your players feel like you've been thinking only about their story all week.",
     staxPattern:
       '"Campaign – Greybridge (Tuesdays)" / "Campaign – Goblin TikTok (Thursdays)" / "Campaign – The Iron Dominion (Sundays)"',
-    seoTitle: "Browser Workspace for Dungeon Masters Running Multiple Campaigns | HeyStax",
+    seoTitle: "Browser Workspaces for Tabletop Campaigns",
     metaDescription:
-      "Switch between three TTRPG campaign worlds without mixing up plots, NPCs, or session notes. HeyStax gives DMs a per-campaign browser workspace shared with players.",
+      "Keep notes, characters and encounter plans separate in a browser workspace for each tabletop campaign.",
     keywords: [
       "dungeon master browser workspace",
       "TTRPG campaign tab organiser",
@@ -1753,9 +1753,9 @@ export const useCases: UseCase[] = [
       "You own a busy vet clinic. Your roles: vet seeing appointments, manager dealing with staff rota and HR, and owner watching the books, marketing, and growth. Each mode uses different tools: clinical software and imaging for patients, scheduling and HR docs for staff, accounting and social media for business.\n\nWithout HeyStax, you have everything half-open all day — x-rays next to payroll, Facebook ads next to lab results. You stay in a fuzzy, stressed \"everything at once\" state. With HeyStax, you carve out three Stax: Consult Room Mode (EHR, lab portal, imaging, client education), Staff and HR (rota, HR documents, feedback forms), and Business (accounting, POS reports, marketing tools).\n\nYou share Staff and HR Stax with your practice manager and Business Stax with your accountant. During consult blocks, you live only in Consult Stax. When it's time to think about the business, you close that and open Business — your brain swaps \"this animal, this family\" for \"this business, this month.\"",
     staxPattern:
       '"Clinic – Consult Room Mode" / "Clinic – Staff & HR" / "Clinic – Business & Growth"',
-    seoTitle: "Browser Workspace for Vet Clinic Owners Wearing Multiple Hats | HeyStax",
+    seoTitle: "Workspaces for Veterinary Clinic Owners",
     metaDescription:
-      "Stop keeping x-rays next to payroll. HeyStax gives vet clinic owners separate browser environments for clinical work, staff management, and business operations.",
+      "Organise clinical reference links, staff planning and business operations in separate browser workspaces.",
     keywords: [
       "vet clinic owner browser workspace",
       "veterinary practice manager tab organiser",
@@ -1791,7 +1791,7 @@ export const useCases: UseCase[] = [
       "You're a pentester. Today: finalizing tests on a fintech API, starting recon on a manufacturing company's external perimeter, and writing the final report for a third client. Each engagement has scopes, tools, notes, and findings.\n\nWithout HeyStax, your browser is full of Burp, recon tools, notes, Jira tickets, and PDFs of scopes. You risk mixing up credentials or URLs between clients — a big no-no. With HeyStax, each engagement gets its own Stax: scope document, tool dashboards, target URLs, findings with severity, and client communication channel. The Reporting Stax has the report template, evidence screenshots, findings summary, and risk rating references.\n\nYou share each Engagement Stax internally with your security team lead. You share nothing cross-client, keeping worlds totally separate and contained. When you work on FintechCo, you open that Stax only, knowing you're inside the right scope. When you move to ManuCorp, you close FintechCo completely. No chance of accidental cross-contamination. You're faster and safer.",
     staxPattern:
       '"Engagement – FintechCo API" / "Engagement – ManuCorp Perimeter" / "Reporting – RetailBank Web App"',
-    seoTitle: "Browser Workspace for Penetration Testers on Multiple Engagements | HeyStax",
+    seoTitle: "Workspaces for Penetration Testing Engagements",
     metaDescription:
       "Keep each pentest engagement in a totally separate browser environment. HeyStax prevents credential and URL cross-contamination between client scopes.",
     keywords: [
@@ -1829,9 +1829,9 @@ export const useCases: UseCase[] = [
       "You're a lecturer. Morning lecture for 2nd years, afternoon office hours, evening work on a research paper revision, and somewhere in between a pile of admin emails. Four different mental spaces: teaching, one-to-one student support, deep research and writing, and bureaucratic checklist hell.\n\nWithout HeyStax, your browser holds lecture slides, Moodle, email, journal submission portal, spreadsheets, and Teams all in one soup. You carry admin frustration into your lecture and student stories into your writing block. With HeyStax, you create four Stax: Teaching (slides, code examples, LMS, Q&A doc), Office Hours (student list with notes, project docs, gradebook), Research (draft paper, reviewer comments, relevant papers, fix notes), and Admin (email, university portals, form docs).\n\nYou share Teaching Stax with your TA and Research Stax with your co-author. When it's time to teach, you open only Teaching Stax. When you sit down at night to revise, you close Admin, open Research, and let your brain sink into theory, not forms.",
     staxPattern:
       '"Teaching – 2nd Year Algorithms (Week 6)" / "Students – Office Hours (Today)" / "Research – Paper Revision: Graph Models" / "Admin – Emails & Forms"',
-    seoTitle: "Browser Workspace for University Lecturers: Teaching, Research, Admin | HeyStax",
+    seoTitle: "Workspaces for Teaching, Research and Admin",
     metaDescription:
-      "Stop carrying admin frustration into your lecture or student stories into your research block. HeyStax gives lecturers separate browser environments per role.",
+      "Separate teaching notes, research links and university admin with a browser workspace for each role.",
     keywords: [
       "university lecturer browser workspace",
       "academic browser context tool",
@@ -1866,9 +1866,9 @@ export const useCases: UseCase[] = [
     content:
       "It's Saturday night and you're deep in your family tree, chasing the Byrne line through census scans, parish records, passenger lists, DNA matches, and old family photos someone uploaded once.\n\nWithout HeyStax, you open twenty-five tabs from Ancestry and MyHeritage, a map, a notes doc, and get hopelessly lost. Which Patrick Byrne is this — the one from Boston or Liverpool? With HeyStax, you create a Family Line Stax for the branch you're investigating. Inside: tree view focused on the relevant branch, census records tabs you're comparing, passenger list for likely matches, and a notes doc with working theories like \"Patrick b. 1884: likely match with ship record from 1905 — check father's name.\"\n\nYou share the Stax with a cousin who's also obsessed. They open it and see exactly which records you're weighing, your working theories, and links to documents. Next time you come back — whether a week or a month later — you open the Stax and your investigation restarts exactly where your last brain left off.",
     staxPattern: '"Family Line – Byrne (Galway to US)"',
-    seoTitle: "Browser Workspace for Genealogy Hobbyists Tracing Family Lines | HeyStax",
+    seoTitle: "Browser Workspaces for Genealogy Research",
     metaDescription:
-      "Pick up a family tree investigation exactly where you left off. HeyStax saves census records, working theories, and DNA match tabs in one named research environment.",
+      "Gather census sources, family tree references and open questions in a browser workspace you can return to.",
     keywords: [
       "genealogy browser workspace tool",
       "family history tab organiser",
@@ -1904,9 +1904,9 @@ export const useCases: UseCase[] = [
       "You're planning a summer trip with your partner and kids. Flights into one city, out of another. Trains between two countries. Airbnbs and hotels. Things to do that work for both adults and kids. A budget you don't want to blow.\n\nWithout HeyStax, you screenshot things, send random links on WhatsApp, have forty tabs of \"maybe\" ideas, and constantly ask \"Where was that cool apartment you found?\" With HeyStax, you spin up a Master Trip Stax with flights search, train timetables, accommodation options, a shared budget spreadsheet, a map with pinned locations, and a Start Page with decisions: \"Lock flights by Sunday\" and \"Decide between Option A and Option B.\"\n\nYou share this Stax with your partner. They open it and see the same options, notes, and budget. When it's trip planning time, you both open the Trip Stax and make decisions from a single shared context instead of juggling fifteen threads. The planning itself stops being a chore and starts feeling like collaborating inside a shared mind.",
     staxPattern:
       '"Trip – Summer 2026 (Master Stax)" / "Trip – City 1 (3 days)" / "Trip – Lakes / Mountains"',
-    seoTitle: "Shared Trip Planning Browser Workspace for Families | HeyStax",
+    seoTitle: "Shared Workspaces for Family Travel Planning",
     metaDescription:
-      "Plan a multi-country trip with your partner from one shared browser workspace. HeyStax replaces scattered WhatsApp links and 40 maybe tabs with a single planning environment.",
+      "Plan a multi-country trip together with one browser workspace for bookings, travel links and shared checklists.",
     keywords: [
       "family trip planning browser workspace",
       "travel planning tab organiser",
@@ -1942,9 +1942,9 @@ export const useCases: UseCase[] = [
     content:
       "She's at the kitchen table trying to get work done when the school calls. Her son melted down in class. They want a meeting tomorrow. Her world for this child spans the school portal, IEP, emails from the SENCO and therapists, government benefits portal, trusted resources, and her own notes from past meetings.\n\nWithout HeyStax, every incident is a fresh storm. She scrambles through her inbox, opens the wrong report, hunts for the last IEP, tries to remember what they promised last time. By the meeting, she's reactive and exhausted. With HeyStax, she already has a School and Supports Stax: school portal, IEP PDF, SENCO emails, benefits portal, a meetings-and-agreements doc, and a Start Page with the last agreement and next actions.\n\nWhen the school calls, she opens that Stax. Everything is ready. She adds a note about today's incident. That evening she shares the Stax with her partner and a trusted advocate. They see the same documents and history. The next day she walks into the meeting as the person who has the full record, not the overwhelmed parent.",
     staxPattern: '"[Child\'s Name] – School & Supports"',
-    seoTitle: "Browser Workspace for Parents of Children With Special Needs | HeyStax",
+    seoTitle: "School Support Workspaces for Parents",
     metaDescription:
-      "Walk into a school meeting with the full record ready. HeyStax gives special needs parents a browser workspace with IEP, SENCO emails, and benefits portal in one place.",
+      "Group school support documents, useful contacts and meeting notes in one browser workspace before the next school call.",
     keywords: [
       "special needs parent browser workspace",
       "IEP browser tool parent",
@@ -1979,9 +1979,9 @@ export const useCases: UseCase[] = [
     content:
       "Bill is 240lbs and has decided: he's running a marathon this year. Not to get skinny — to prove to himself he can. His world now includes beginner training plans, YouTube videos on form, articles on running at higher weight, shoe and gear reviews, a calendar, and nutrition guides.\n\nWithout HeyStax, he keeps googling the same stuff. Training plans in one tab, shoe reviews in another, a random blog on his phone. He forgets which plan he chose. Every time he thinks about training, he has to rebuild the universe. With HeyStax, he builds a Marathon Stax: the one training plan he chose, a shoe shortlist tab, a run-logging spreadsheet, a YouTube playlist for form and recovery, a calendar showing the build, and a Start Page with this week's long run and today's action.\n\nHe shares the Stax with a running buddy or accountability friend. They can see his plan, drop links, leave comments. Every time doubt creeps in, the task is simple: open the Marathon Stax. The plan, the progress, and the \"why\" all load at once. He's not restarting the project every time he laces up — he's continuing a story.",
     staxPattern: '"Bill – Marathon 2025"',
-    seoTitle: "Browser Workspace for First-Time Marathon Runners | HeyStax",
+    seoTitle: "Browser Workspace for First-Time Marathon Runners",
     metaDescription:
-      "Stop googling the same training content every week. HeyStax saves your plan, log, and motivation in one named browser workspace — open it and continue the story.",
+      "Keep your marathon plan, logs and training resources in a named workspace you can pick up each week.",
     keywords: [
       "marathon training browser workspace",
       "running plan tab organiser",
@@ -2017,9 +2017,9 @@ export const useCases: UseCase[] = [
       "Anne just got laid off. So did three friends from the same company. They start a weekly accountability call. Anne is building an interview pipeline. Friend 1 is launching freelance consulting. Friend 2 is exploring a career pivot. Friend 3 is finally shipping a personal project.\n\nWithout HeyStax, calls devolve into vague \"yeah, I did some stuff.\" Browsers are chaos: job boards, half-written resumes, bookmarked posts. With HeyStax, they create a shared Accountability Crew Stax with each person's quarter goal, weekly checkpoints, shared resources, and the meeting link. Then each person creates a personal Stax — Anne's has her CV versions, LinkedIn saved searches, applications tracker, draft outreach messages, and a Start Page: \"Apply to 2 roles today. DM 1 person at a company I care about.\"\n\nOn call day they open the shared Stax, then each opens their own when it's their turn. Between calls they can peek at each other's Stax and see real work, not just self-reported stories. The accountability becomes grounded: not \"I'll do something by EOW\" but \"I will move the next action in my Stax.\"",
     staxPattern:
       '"Laid Off, Leveling Up – Accountability Crew" / "Anne – Job Search & Interviews"',
-    seoTitle: "Browser Workspace for Job Seekers After a Layoff | HeyStax",
+    seoTitle: "Browser Workspace for Job Seekers After a Layoff",
     metaDescription:
-      "Turn vague accountability into concrete action. HeyStax gives laid-off professionals a personal job search workspace and a shared crew Stax for weekly check-ins.",
+      "Keep a personal job search workspace and a shared place for weekly commitments and accountability check-ins.",
     keywords: [
       "job search browser workspace",
       "laid off productivity browser tool",
@@ -2055,9 +2055,9 @@ export const useCases: UseCase[] = [
       "Different Anne. She's building an app and has decided she doesn't care about scale yet. She cares about one real paying customer at a time. Her reality: a basic landing page, a Supabase backend, customer interview notes, Stripe, a list of twenty people she thinks she can help, and DM threads.\n\nWithout HeyStax, it's one soup: code editor, landing page builder, Stripe dashboard, Gmail, DMs. When she tries to focus on just one customer, eleven other tabs whisper in her face. With HeyStax, she creates a separate Stax for each prospective customer she's truly dancing with — each containing their conversation thread, notes, a doc on what their world looks like, the specific prototype view, and a Start Page with one or two next actions.\n\nShe also keeps a Core Product Stax for her own engineering work. She shares Customer Stax with a mentor who can see the thread, the prototype, and the notes. Her metric becomes: how many Customer Stax have moved from exploring to paid?",
     staxPattern:
       '"Customer 001 – Jamie (Freelance Designer)" / "Customer 002 – Priya (Ops Manager)" / "Build – Core Product"',
-    seoTitle: "Browser Workspace for Bootstrapping Founders Chasing First Customers | HeyStax",
+    seoTitle: "Workspaces for Finding Your First Customers",
     metaDescription:
-      "Focus on one real paying customer at a time. HeyStax gives bootstrapping founders a per-prospect browser workspace with conversation notes and next actions.",
+      "Track one prospective customer at a time with a browser workspace for the offer, conversation notes and next action.",
     keywords: [
       "bootstrapping founder browser workspace",
       "customer development tab organiser",
@@ -2092,9 +2092,9 @@ export const useCases: UseCase[] = [
     content:
       "He's the responsible child for his ageing mum. His world: GP and specialist portals, medication lists, lab results, legal docs like power of attorney and will, home care providers, benefits and pension info, and siblings' WhatsApp thread full of opinions.\n\nWithout HeyStax, every new issue — a fall, a new prescription, a letter about benefits — sends him back into the mess. He hunts for logins, can't remember which doctor said what, and can't quickly answer siblings' questions. With HeyStax, he defines a Mum Health and Life Admin Stax: GP portal, specialist portal, medications tracker, legal docs folder, benefits portal, a timeline and notes doc, and a Start Page with last updates and next actions.\n\nHe shares this Stax with his siblings. When the benefits letter arrives or the doctor calls, he opens the Stax, takes notes in one place. Siblings can self-serve: \"Oh, she already had that scan; here's the date.\" The caregiving load is still heavy. But the cognitive retrieval tax is much lighter.",
     staxPattern: '"Mum – Health & Life Admin"',
-    seoTitle: "Browser Workspace for Family Caregivers Managing an Ageing Parent | HeyStax",
+    seoTitle: "Browser Workspaces for Family Caregivers",
     metaDescription:
-      "Cut the cognitive retrieval tax of caregiving. HeyStax gives family caregivers one browser workspace for GP portals, medications, legal docs, and benefits info.",
+      "Gather useful GP, care, benefits and paperwork links in one browser workspace for an ageing parent's care.",
     keywords: [
       "family caregiver browser workspace",
       "ageing parent care tab organiser",
@@ -2130,9 +2130,9 @@ export const useCases: UseCase[] = [
       "They're newly sober. Life is now three overlapping, fragile layers: recovery (online meetings, sponsor contact, readings, journaling), work (still have a job, still have responsibilities), and rebuilding (money, relationships, health).\n\nWithout HeyStax, the recovery tabs sit in the same window as work email and YouTube. One bad day, they go searching for help but fall into distraction instead. With HeyStax, they create three Stax: Recovery Daily Kit (online meeting directory, daily reading, journal, sponsor contact, and a Start Page: \"If craving: 1) text X, 2) open meeting link, 3) write 5 sentences\"), Work Today (email, task list, project docs), and Rebuild Money and Life (bank accounts, budget tracker, small goals list).\n\nThey share the Recovery Stax with their sponsor or a trusted friend: \"If I text you, this is the world I'm using.\" When things get wobbly, the action is: open Recovery Stax. No search. No choice architecture. Just the next right tools.",
     staxPattern:
       '"Recovery – Daily Kit" / "Work – Today" / "Rebuild – Money & Life"',
-    seoTitle: "Browser Workspace for People in Recovery Rebuilding Their Life | HeyStax",
+    seoTitle: "Browser Workspaces for Recovery Routines",
     metaDescription:
-      "When things get wobbly, the action is simple: open Recovery Stax. HeyStax gives people in recovery a named browser environment with the next right tools ready.",
+      "Keep recovery resources, support contacts and the next step you chose in a named browser workspace for difficult days.",
     keywords: [
       "recovery browser workspace tool",
       "sobriety productivity browser",
@@ -2167,9 +2167,9 @@ export const useCases: UseCase[] = [
     content:
       "She's helping tenants in a building organize around rent hikes and repairs. Her world: group messaging, local tenant rights resources, city housing department portal, a spreadsheet of tenants and issues, petition forms, and meeting notes.\n\nWithout HeyStax, every WhatsApp ping sends her into ad hoc mode. When the city asks for specifics, she wastes time re-building the list. Tenants ask \"what's the latest?\" and she has to reconstruct it manually. With HeyStax, she defines a Tenants Stax: shared spreadsheet of tenants and issues, tenants' union site, city complaint portal, shared demands and timeline doc, meeting notes, and a Start Page: \"Current phase: collect 30 signatures. Next actions: reach out to flats 2B, 3C, 5A.\"\n\nShe shares this Stax with the tenant committee. Anyone who joins can onboard themselves: read history, check demands, see who's involved. When someone new asks \"how can I help?\" instead of a forty-minute info dump she says: \"Open the Tenants Stax. Start with the doc Read First, then text me.\"",
     staxPattern: '"Tenants – Building 42 Oak Street"',
-    seoTitle: "Shared Browser Workspace for Community Organizers | HeyStax",
+    seoTitle: "Shared Browser Workspace for Community Organizers",
     metaDescription:
-      "Onboard new volunteers instantly. HeyStax gives community organizers a shared browser workspace with tenant spreadsheets, petition forms, and current phase visible.",
+      "Give new tenant group volunteers a shared workspace with current actions, forms and links to the group's working documents.",
     keywords: [
       "community organizer browser workspace",
       "tenant organizing tab organiser",
@@ -2204,9 +2204,9 @@ export const useCases: UseCase[] = [
     content:
       "They're moving from Dublin to Berlin. Tabs everywhere: visa and registration requirements, housing websites, job prospects, cost-of-living comparisons, language resources, airline and moving quotes, and a spreadsheet of things to cancel and set up.\n\nWithout HeyStax, the move exists as fifty tabs across devices plus notes in three apps. They forget which guide they trusted. Every planning session feels like starting over. With HeyStax, they create a Move Stax: official city registration site, trusted moving guide, flat rental portals, job board, budget sheet, and a checklist doc split into Ireland (cancel, close, change) and Germany (register, bank, insurance, SIM).\n\nThey share the Stax with their partner, family, or a friend helping them. Conversations become: \"Can you look at the Move Stax and see what's left under Before leaving Ireland?\" and \"I added a new flat to the tab, take a look.\" When anxiety spikes, they don't have to remember everything. They just open their Move world and do one next action.",
     staxPattern: '"Move – Dublin to Berlin 2026"',
-    seoTitle: "Browser Workspace for Planning a Big Move Abroad | HeyStax",
+    seoTitle: "Browser Workspace for Planning a Big Move Abroad",
     metaDescription:
-      "Stop planning an international move from scattered tabs and notes in three apps. HeyStax gives expats a single browser workspace with visa, housing, and checklists.",
+      "Keep visa research, housing options and moving checklists together in one browser workspace for an international move.",
     keywords: [
       "expat move planning browser workspace",
       "relocating abroad tab organiser",
@@ -2241,9 +2241,9 @@ export const useCases: UseCase[] = [
     content:
       "She's been painting for years and finally decided to sell prints and originals. Current needs: decide on a platform, photograph artwork, set prices, set up payment and shipping, promote on Instagram and TikTok, track orders and commissions.\n\nWithout HeyStax, she flutters between tutorials, shop platforms, pricing advice, and Instagram, never anchoring the structure. Every time she thinks \"I should work on the shop,\" she has to remember what the next step even is. With HeyStax, she creates an Art Shop Launch Stax: chosen platform admin, a piece-listing doc with sizes, mediums, and prices, shipping resources, payment setup page, Canva for images, and a Start Page with a three-step launch path: finalize ten pieces, upload photos and descriptions, post first teaser on Instagram.\n\nShe shares the Stax with a trusted friend cheering her on. They can see concretely how close she is and add links like \"use this packaging supplier.\" Every launch session starts by opening that one Stax; the \"I'm bad at admin\" voice has less power when the admin world is already arranged.",
     staxPattern: '"Art Shop – Launch"',
-    seoTitle: "Browser Workspace for Artists Launching an Online Shop | HeyStax",
+    seoTitle: "Browser Workspaces for Artists Opening a Shop",
     metaDescription:
-      "Stop fluttering between tutorials and platform tabs without anchoring progress. HeyStax gives artists and makers a structured browser workspace for their shop launch.",
+      "Keep product ideas, shop setup and launch tasks in one browser workspace when turning your art into an online shop.",
     keywords: [
       "artist shop launch browser workspace",
       "maker etsy browser tool",
@@ -2279,7 +2279,7 @@ export const useCases: UseCase[] = [
       "They're doing a degree, spinning up a little freelance income on the side, and dealing with family pressure about grades and \"real jobs.\" Their worlds: university (learning platform, lecture slides, assignment portals), side hustle (portfolio, Upwork listings, invoicing, client chats), and family (budget, long-term planning, maybe visa or loan info).\n\nWithout HeyStax, everything collides. They sit down to work on an assignment and end up scrolling Upwork. They try client work with a lecture PDF half-open and WhatsApp from home asking about exam results. With HeyStax, they split reality into three Stax: Uni Current Modules, Side Hustle Clients and Pipeline, and Life Money and Future.\n\nThey share Side Hustle Stax with a friend or mentor and a safe view of Uni Stax with a study buddy. When they say \"I'm doing uni work now,\" they open Uni Stax and close the others. When they say \"I'm doing client work now,\" they open Side Hustle Stax. The work doesn't get easier, but switching between selves becomes intentionally controlled instead of chaotic.",
     staxPattern:
       '"Uni – Current Modules (This Week)" / "Side Hustle – Clients & Pipeline" / "Life – Money, Family, Future"',
-    seoTitle: "Browser Workspace for Students Balancing Uni and a Side Hustle | HeyStax",
+    seoTitle: "Workspaces for University and a Side Hustle",
     metaDescription:
       "Stop sitting down for an assignment and ending up on Upwork. HeyStax gives university students separate browser worlds for study, freelancing, and life.",
     keywords: [
@@ -2317,9 +2317,9 @@ export const useCases: UseCase[] = [
     content:
       "Mary has just retired after 35 years in a corporate job. Everyone says \"enjoy it!\" but her brain is full of static: pension options, health insurance, trips she'd love to take, volunteer roles she bookmarked, an online course she keeps thinking about, and a vague sense she should do something with all this time.\n\nWithout HeyStax, it all lives in her head and scattered tabs. One day pensions, the next walking tours in Italy, the next a YouTube rabbit hole. Nothing moves forward. With HeyStax, she builds two Stax: Retirement Foundations (pension provider, bank accounts, health insurance, monthly baseline budget, Start Page: confirm drawdown meeting, book health check) and Second Act (volunteer opportunities, adult education courses, travel ideas, a brainstorm doc: \"What do I want the next 5 years to feel like?\" with one focus for this quarter).\n\nShe shares Foundations Stax with her financial advisor and adult child, and Second Act Stax with a close friend who can nudge her. Instead of vague \"someday,\" she opens one Stax and pushes one concrete next action. Retirement becomes an intentional project, not just an absence of work.",
     staxPattern: '"Retirement – Foundations" / "Retirement – Second Act"',
-    seoTitle: "Browser Workspace for Retirees Planning Their Second Act | HeyStax",
+    seoTitle: "Browser Workspaces for Life After Retirement",
     metaDescription:
-      "Turn retirement from a drift into an intentional project. HeyStax gives retirees a browser workspace for pension planning and a Second Act exploration environment.",
+      "Keep pension research and second-act ideas together so you can move a retirement plan forward at your own pace.",
     keywords: [
       "retiree browser workspace tool",
       "retirement planning tab organiser",
@@ -2355,9 +2355,9 @@ export const useCases: UseCase[] = [
       "He's 17, final year of school, trying to get into college. His world: CAO, UCAS, or Common App, college websites, course descriptions, grades, personal essay drafts, scholarship info, and teacher advice.\n\nWithout HeyStax, he's got twenty-five tabs, a half-finished essay, a WhatsApp chat about easiest courses, and a random Reddit thread. Every time he sits down to work on college stuff, he gets overwhelmed and does almost nothing. With HeyStax, he defines two Stax: Research and Choices (tabs for each course and university, a comparison spreadsheet, counsellor notes) and Applications and Essays (application portals, personal statement drafts, deadlines list, a doc titled \"My story and what I bring,\" and a Start Page: finish first draft by Friday, confirm teacher reference).\n\nHe shares Research Stax with a parent or mentor so they can see choices instead of nagging abstractly. He shares Essays Stax with an English teacher who can leave comments in context. Now college stuff isn't amorphous. It's: open the Applications Stax, do the next visible thing, close it.",
     staxPattern:
       '"College – Research & Choices" / "College – Applications & Essays"',
-    seoTitle: "Browser Workspace for College Applicants and Their Essays | HeyStax",
+    seoTitle: "Browser Workspaces for College Applications",
     metaDescription:
-      "Turn college applications from amorphous panic into a structured browser workspace. HeyStax helps students track choices, essays, and deadlines without overwhelm.",
+      "Keep college choices, essays and application deadlines together in a browser workspace you can return to.",
     keywords: [
       "college application browser workspace",
       "university application tab organiser",
@@ -2392,9 +2392,9 @@ export const useCases: UseCase[] = [
     content:
       "She's in university. Grades are tanking. She's behind in three modules, ashamed, and dodging emails. Her mental browser: LMS with overdue assignments, confusing lecture slides, unanswered emails from lecturers, student support pages she can't quite click on.\n\nWithout HeyStax, she opens the LMS, sees the mountain of red \"late\" labels, and closes the tab. Maybe scrolls TikTok. The story in her head is \"it's too late anyway.\" With HeyStax, she constructs a Triage Mode Stax with help from a tutor: LMS homepage, one tab per module she's still trying to pass, a Reality Check doc (current grade, missing pieces, pass threshold per module), student support links, and a Start Page that says: \"This is not about being perfect. This is about not disappearing. Today: email one lecturer and say I'm behind. Submit any version of Assignment X, even if incomplete.\"\n\nShe shares the Stax with someone safe — a counsellor, tutor, or sibling. They can see the real state, not just \"I'm fine.\" When she opens this Stax, the chaos is structured: modules listed, deadlines visible, one action highlighted. It turns \"I'm failing so I'll avoid it\" into \"here is my failing, and here is one thing I can do today.\"",
     staxPattern: '"Uni – Triage Mode (Saving This Semester)"',
-    seoTitle: "Browser Workspace for Struggling Students Saving the Semester | HeyStax",
+    seoTitle: "Workspaces for Getting a Semester Back on Track",
     metaDescription:
-      "Turn 'I'm failing so I'll avoid it' into 'here is my failing, and here is one thing I can do today.' HeyStax gives struggling students a triage browser workspace.",
+      "Put course deadlines, support links and today's first task in a browser workspace for getting a semester back on track.",
     keywords: [
       "failing student browser workspace",
       "university triage browser tool",
@@ -2429,9 +2429,9 @@ export const useCases: UseCase[] = [
     content:
       "His life looks okay on the surface: bills mostly paid, work okay, relationships fine-ish. But under the hood: a credit card balance that's growing, a small health issue he's been ignoring, a certification he needs for his job, and a side project he claims he really wants but never moves.\n\nWithout HeyStax, he dismisses each worry as it pops up. \"I'll deal with the card when it's bigger.\" \"If it was serious, my body would shout louder.\" So he does nothing. The alarms become background noise. With HeyStax, he builds an Alarms Stax: bank and credit card, health portal, certification page, a doc titled \"If I ignore this for a year, what happens?\" and a Start Page listing the truth and next actions: set up extra payment, book GP appointment, block two hours for certification study.\n\nHe shares the Stax with a partner or accountability friend — \"these are my quiet alarms; don't let me pretend they don't exist.\" Once a week he opens this Stax on purpose. Not to catastrophize, but to take one small corrective action per alarm. Procrastination becomes a pattern he can see in a single workspace, not a vibe he endlessly rationalises.",
     staxPattern: '"Alarms – Stuff I Keep Dismissing"',
-    seoTitle: "Browser Workspace for the Quiet Alarms You Keep Ignoring | HeyStax",
+    seoTitle: "A Workspace for the Tasks You Keep Putting Off",
     metaDescription:
-      "Give your quiet alarms a named, contained place to live. HeyStax helps comfortable procrastinators face a credit card balance, health issue, or stalled project one action at a time.",
+      "Give an overdue bill, unfinished project or other lingering task a named place to keep one clear next action.",
     keywords: [
       "procrastination browser workspace tool",
       "quiet alarms productivity browser",
@@ -2466,9 +2466,9 @@ export const useCases: UseCase[] = [
     content:
       "She's going in for surgery in a month. Her world explodes into pre-op instructions, hospital portal, insurance, work time-off arrangements, who will mind the kids, meals, transport, and recovery planning for physio and follow-ups.\n\nWithout HeyStax, she prints some stuff, bookmarks other bits, leaves emails starred. She wakes at 3am thinking \"Did I ever confirm who's picking me up?\" With HeyStax, she creates a Surgery and Recovery Plan Stax: hospital portal, pre-op instructions, insurance portal, employer HR policy, a shared household doc for while she's in hospital, and recovery equipment list. The Start Page is split into timelines: This Week (book pre-op tests, confirm leave), Week Before (stop medication X, final hospital check), and After Surgery (schedule physio, review at-home care).\n\nShe shares the Stax with her partner and a family member. They can see what needs to happen when and add to the household doc. The surgery isn't just a date. It's a structured project with shared visibility. When she gets scared, she opens the Stax and can tell: \"I'm actually doing what needs to be done.\"",
     staxPattern: '"Surgery – Operation & Recovery Plan"',
-    seoTitle: "Browser Workspace for Pre-Surgery Planning and Recovery | HeyStax",
+    seoTitle: "Browser Workspaces for Surgery Preparation",
     metaDescription:
-      "Turn surgery prep from a 3am anxiety spiral into a structured project. HeyStax gives patients a shared browser workspace with pre-op steps, insurance, and recovery plan.",
+      "Keep appointment links, insurance paperwork and the instructions from your care team together when preparing for surgery.",
     keywords: [
       "pre-surgery planning browser workspace",
       "surgery prep tab organiser",
@@ -2503,9 +2503,9 @@ export const useCases: UseCase[] = [
     content:
       "His father just died. He's numb, exhausted, and still the one everyone looks to for \"what happens now?\" Immediate load: contact funeral home, decide on burial or cremation, talk to priest, coordinate obituary, notify relatives, sort clothes, photos, music, deal with costs.\n\nWithout HeyStax, he's doing all this from his head and phone: calls, emails, half-open tabs on funeral packages, a note somewhere with the priest's number. Every small thing feels huge because he has to remember it, do it, and feel it simultaneously. With HeyStax, he quietly creates a Funeral and Farewell Stax: funeral home website, ceremony details, a Decisions doc (date, place, readings, speakers), a photos folder, an obituary draft, and a \"Who to call\" notes doc. The Start Page is a simple, gentle checklist: today confirm date and time, choose three photos, ask if someone wants to speak.\n\nHe shares the Stax with one sibling and a close cousin. They can help draft the obituary, pick music, own some calls. He doesn't need to hold the whole thing in his head. He opens the Stax, does the next piece, closes it when his brain can't carry more. The grief is still raw. HeyStax just reduces the administrative cruelty layered on top.",
     staxPattern: '"Dad – Funeral & Farewell"',
-    seoTitle: "Browser Workspace for Funeral Planning While Grieving | HeyStax",
+    seoTitle: "Shared Workspaces for Funeral Planning",
     metaDescription:
-      "Reduce the administrative cruelty layered on top of grief. HeyStax gives grieving families a shared browser workspace with decisions, contacts, and a gentle checklist.",
+      "Keep decisions, contacts and a shared checklist together while your family arranges a funeral.",
     keywords: [
       "funeral planning browser workspace",
       "grief admin browser tool",
@@ -2540,9 +2540,9 @@ export const useCases: UseCase[] = [
     content:
       "A few weeks after the funeral, the executor faces a new mountain: will and probate docs, bank accounts, insurance policies, utility accounts to close or transfer, house sale or transfer, and letters from lawyers and tax authorities. Siblings keep asking \"what's happening?\"\n\nWithout HeyStax, they drown in envelopes, PDFs, and browser tabs. It all feels endless. They keep promising to deal with the estate soon but never want to open that pile. With HeyStax, they create an Estate Executor Workspace Stax: probate guidance, lawyer email thread, spreadsheet of accounts and assets, a Tasks and Status doc, and a Start Page with grouped actions — Bank and Money, House, and Siblings update.\n\nThey share a read-only version with siblings. Everyone can see the checklist and know progress. Fewer \"so what's going on?\" phone calls. They open the Stax once or twice a week as estate time, handle one cluster, then close it. Instead of \"I should be doing everything,\" they're doing something in a defined container.",
     staxPattern: '"Estate – [Name] (Executor Workspace)"',
-    seoTitle: "Browser Workspace for Estate Executors After a Death | HeyStax",
+    seoTitle: "Probate Workspaces for Estate Executors",
     metaDescription:
-      "Handle probate, bank accounts, and property in defined sessions without drowning. HeyStax gives estate executors a shared browser workspace with a visible progress checklist.",
+      "Organise probate documents, property tasks and progress notes in a named browser workspace for estate administration.",
     keywords: [
       "estate executor browser workspace",
       "probate planning browser tool",
@@ -2577,9 +2577,9 @@ export const useCases: UseCase[] = [
     content:
       "She's 42. Life is fine. Stable job she doesn't love. Relationship that's more logistics than connection. Health basically okay. A creative dream she's been saying \"I'll do later\" for 15 years. These are quiet alarms, not emergencies — which makes them easier to ignore.\n\nWithout HeyStax, she feels low-level dissatisfaction and occasionally binge-reads self-help or checks job boards. Then back to autopilot. With HeyStax, she creates a Nagging Thoughts Stax: a journal doc (\"What's bothering me that I keep minimising?\"), job market roles she's curious about, a doc (\"If nothing changes in 5 years, what does life look like?\"), an outline for a creative project, and therapy or coaching resources. The Start Page asks three gentle but pointed questions: \"What is one experiment I could run in the next 90 days?\" \"What am I afraid will happen if I never try?\" \"Who is one person I could talk to?\"\n\nShe shares this Stax with one trusted person. Once a week she opens it on purpose — not to fix her entire life, but to move one experiment forward: book a therapy consult, sign up for a class, send an email, set a coffee with someone in a job she admires. Instead of letting the \"everything's fine\" mask smother the alarms, she gives them a contained, named place to live and evolve.",
     staxPattern: '"Life – Nagging Thoughts I Don\'t Want to Lose"',
-    seoTitle: "Browser Workspace for Midlife Quiet Crisis and Personal Change | HeyStax",
+    seoTitle: "Browser Workspaces for Midlife Change",
     metaDescription:
-      "Give your quiet alarms a named place to live and evolve. HeyStax helps people in a midlife rut move one experiment forward each week without fixing their entire life.",
+      "Keep a small personal experiment and its next step in one browser workspace while you work through a midlife change.",
     keywords: [
       "midlife crisis browser workspace",
       "personal change browser tool",
@@ -2616,9 +2616,9 @@ export const useCases: UseCase[] = [
       "He's a tenured professor who's now a candidate for state senate. The campaign is a different beast: opposition oppo teams digging into twenty years of career, local radio and TV interviews, a campaign team that's half volunteers, family under new scrutiny, and his own health and mental bandwidth at risk.\n\nWithout HeyStax, his laptop is a disaster: academic papers, campaign strategy docs, health portal, school emails, and security briefings in the same tab bar. His partner asks \"what's the plan if they go after us?\" and there's no actual place where that plan lives. With HeyStax, he splits his life into four Stax: Campaign Strategy and Field (polling, voter file, field plan, issue briefs), Campaign Media and Messaging (press list, talking points, interview calendar, \"Stories I actually want to tell\"), Personal Health and Bandwidth (health portal, sleep tracker, therapist scheduler, non-negotiables doc), and Family Safety and Support (security advisor notes, school portals, privacy boundaries doc).\n\nBefore an interview, he opens Media Stax — no grading, no Twitter, just prep. After a brutal day, he closes campaign worlds, opens Health Stax, and books the next therapy session while he's still clear he needs it. He might still get hit hard. But each role has its own cockpit, and he chooses which one to inhabit.",
     staxPattern:
       '"Campaign – Strategy & Field" / "Campaign – Media & Messaging" / "Personal – Health & Mental Bandwidth" / "Family – Safety, Boundaries, & Support"',
-    seoTitle: "Browser Workspace for Political Candidates Under Pressure | HeyStax",
+    seoTitle: "Browser Workspaces for Political Candidates",
     metaDescription:
-      "Manage campaign strategy, media, personal health, and family safety in separate browser cockpits. HeyStax gives candidates a named environment for each role they inhabit.",
+      "Keep campaign planning, media preparation and personal commitments in separate browser workspaces.",
     keywords: [
       "political candidate browser workspace",
       "campaign manager tab organiser",
@@ -2654,9 +2654,9 @@ export const useCases: UseCase[] = [
       "Ger lives in a semi-detached house with a decent garden. His goal: in two years, the majority of their veg comes from out that back door. He needs soil testing, a polytunnel, crop rotation plans, a season-by-season task list, advice from people who've done this, and buy-in from his partner and kids.\n\nWithout HeyStax, he spends winter opening random gardening blogs and watching homesteading videos at 11pm, then forgetting what mattered. Seasons roll past: \"Ah, we missed planting time again. Next year.\" With HeyStax, he sets up a master Food by 2027 Stax: soil analysis service, a beds layout and crop rotation spreadsheet, polytunnel supplier shortlist, a region-specific planting calendar, and a doc titled \"What We Actually Want to Eat.\" The Start Page is explicitly seasonal: This Winter — get soil test done, order polytunnel. Spring Year 1 — build beds, plant potatoes, salad, peas.\n\nHe shares the Stax with his partner for budget and realistic timeline input and a read-only version with a local gardening group for feedback. Instead of vague self-sufficiency dreams, Ger has a literal two-year project cockpit he opens every weekend.",
     staxPattern:
       '"Back Garden – Food by 2027" / "Garden – Polytunnel Setup" / "Garden – Year 1 Crops"',
-    seoTitle: "Browser Workspace for Home Gardeners Growing Their Own Food | HeyStax",
+    seoTitle: "Browser Workspaces for Growing Your Own Food",
     metaDescription:
-      "Stop missing planting season every year. HeyStax gives home gardeners a structured two-year project cockpit with soil tests, crop plans, and a seasonal Start Page.",
+      "Plan what to plant and when with a browser workspace for soil notes, crop plans and seasonal checklists.",
     keywords: [
       "home gardener browser workspace",
       "food growing browser tool",
@@ -2691,9 +2691,9 @@ export const useCases: UseCase[] = [
     content:
       "Mary is in her 40s. In her early 20s she acted — small theatre, student films. It lit her up like nothing else. But then life happened: a job, bills, safety. She buried that dream deep. Now every time she sees a great performance, something inside her twists. She knows: if she doesn't at least try again, she'll regret this on her deathbed.\n\nWithout HeyStax, she binge-watches \"how to get into acting\" videos, follows actors on Instagram, bookmarks classes, opens casting sites, and never pulls the trigger. With HeyStax, she creates a Return to Acting Stax with three dimensions: Craft and Confidence (local classes, online scene study, a doc of roles she's drawn to, monologue list), Career Mechanics (casting sites, headshot photographers, union info, a starter-path doc), and Life Architecture (calendar with realistic windows, budget for headshots and classes, notes shared with partner: \"This is what I want and what it will cost us\").\n\nShe shares the Stax with one brutally honest friend. When she sits down to \"do something about acting,\" she doesn't re-google classes. She opens her Acting Stax, where her past desire is acknowledged, the industry reality is mapped, and the next move is written by a clear-headed version of her.",
     staxPattern: '"Mary – Return to Acting"',
-    seoTitle: "Browser Workspace for Returning to a Dream You Put on Hold | HeyStax",
+    seoTitle: "Workspaces for Returning to Creative Work",
     metaDescription:
-      "Treat your buried creative dream like a real project. HeyStax gives people returning to acting (or any creative pursuit) a structured browser workspace with craft, career, and life architecture.",
+      "Gather practice materials, leads and one next action in a browser workspace as you return to acting or another creative pursuit.",
     keywords: [
       "returning actor browser workspace",
       "creative career browser tool",
@@ -2729,9 +2729,9 @@ export const useCases: UseCase[] = [
       "He's a software engineer who reads too much climate science to sleep well. National politics is slow and individual lifestyle tweaks aren't enough. But local resilience is something he could influence: community solar, tool libraries, food co-ops, emergency prep.\n\nWithout HeyStax, he doom-scrolls climate Twitter, shares an article, feels sick, does nothing structured. Everything feels both urgent and impossible. With HeyStax, he defines a Local Resilience Stax: city climate adaptation docs, examples of successful projects, an assets-and-people doc, a map with important locations, and a community Slack or Discord. The Start Page is deliberately narrow: \"Phase 1 (3 months): meet five people already doing something locally. Pick one pilot project and commit.\"\n\nOnce the pilot is chosen, he creates a dedicated Stax for it — say, a Tool Library with examples, space options, cost sheet, and volunteer roster. He shares the Resilience Stax with his initial group and the project Stax with whoever commits. Now climate anxiety has a container, a project universe. He can schedule resilience time, open that Stax, and work on structure, not just feelings.",
     staxPattern:
       '"Local Resilience – Project (My Town)" / "Tool Library – Pilot"',
-    seoTitle: "Browser Workspace for Climate-Anxious Engineers Building Local Resilience | HeyStax",
+    seoTitle: "Workspaces for Local Climate Resilience Projects",
     metaDescription:
-      "Turn climate anxiety into a structured local project. HeyStax gives engineers and activists a browser workspace for community solar, tool libraries, and food co-ops.",
+      "Keep community solar, tool library and food co-op research organised in a browser workspace for local projects.",
     keywords: [
       "climate resilience browser workspace",
       "community project tab organiser",
@@ -2766,9 +2766,9 @@ export const useCases: UseCase[] = [
     content:
       "She's a nurse working rotating night shifts. She's also been carrying a story in her head for years — a novel based on things she's seen and felt, fictionalized. Her world is shift schedules, exhaustion, emotional overflow, scraps of dialogue noted in her phone, and Word documents with half-started chapters.\n\nWithout HeyStax, on a day off she opens a Word doc called \"Novel draft v3,\" stares at it, then ends up doing laundry, doomscrolling, or sleeping. Her story feels like a foggy dream. With HeyStax, she creates a Novel Stax: main manuscript doc, a scenes-and-snippets note, a simple outline, resources on writing in small bursts, and a calendar showing realistic writing windows between shifts. The Start Page says: \"You do NOT have to be a full-time writer. Goal this quarter: 3 finished chapters, no matter how bad. Today: write one messy scene.\"\n\nShe shares the Stax with no one at first — it's her private sanctuary. Later, when ready, she shares it with one trusted reader. When she has forty minutes of alive brain, she doesn't waste it looking for the right file. She opens the Novel Stax and continues the story. Over a year, that's the difference between \"I always wanted to write\" and \"I wrote a damn book while saving lives at night.\"",
     staxPattern: '"Novel – Night Shift Stories"',
-    seoTitle: "Browser Workspace for Nurses and Shift Workers Writing a Novel | HeyStax",
+    seoTitle: "Novel Writing Workspaces for Shift Workers",
     metaDescription:
-      "Stop wasting your 40 minutes of alive brain looking for the right file. HeyStax gives night shift writers a private novel workspace they can open and continue instantly.",
+      "Open your manuscript, research and next scene together when you have a short break between shifts.",
     keywords: [
       "nurse writer browser workspace",
       "night shift writing browser tool",
@@ -2806,7 +2806,7 @@ export const useCases: UseCase[] = [
       "You open a tab to look something up. That leads to another tab. Then a Slack notification sends you to three more. By lunch you have over a hundred tabs spread across four windows, and you can't close any of them because each one represents a thought you haven't finished processing. The ADHD brain uses browser tabs the way most people use sticky notes — as external working memory. Researchers call this \"cognitive offloading\": when your internal working memory is unreliable, you outsource it to your environment. Open tabs become placeholders for ongoing tasks, half-read articles, and \"I'll get to this\" intentions.\n\nThe problem is that tab hoarding doesn't scale. Once you pass fifty tabs, you can't find the one you need. The browser slows down, the favicons blur together, and the nagging visual clutter adds background anxiety. You've turned a coping mechanism into a second problem. According to a study by Joseph Chee Chang et al., people treat tabs as a to-do list that \"nags\" at them — but the nag becomes noise when there are too many.\n\nHeyStax turns the chaotic tab hoard into named, resumable contexts. Instead of 147 tabs in one window, you have six or seven Stax: one for the client project, one for the side build, one for personal research, one for finances. Each Stax saves the exact tabs you need, plus a next action telling you where you left off. Close the Stax, the tabs vanish. Open it again, everything reappears — plus the note you left yourself. Your browser stays clean. Your external brain stays organized. You stop losing thoughts because they're not floating in tab purgatory anymore — they're saved in a named context you can reopen any time.",
     staxPattern:
       '"Client Project – Dev" / "Side Build – AI Experiment" / "Personal Research – ADHD Strategies" / "Finances – Tax Prep"',
-    seoTitle: "ADHD Tab Hoarding Solution | HeyStax",
+    seoTitle: "ADHD Tab Hoarding Solution",
     metaDescription:
       "Stop using 100+ browser tabs as external memory. HeyStax saves each context as a named Stax you can close and reopen without losing a single thought.",
     keywords: [
@@ -2844,9 +2844,9 @@ export const useCases: UseCase[] = [
       "Task initiation is one of the most debilitating ADHD symptoms. In online ADHD communities, people rank it alongside time blindness and emotional dysregulation as the symptoms that most damage their careers and self-image. You sit down at your desk. You have a clear task: write the report, review the PR, reply to the email chain. You understand what needs doing. You even want to do it. But your body won't move. Your brain won't engage. You open a new tab, check something irrelevant, come back, and the wall is still there.\n\nDr. Russell Barkley's research shows ADHD brains run on low dopamine, creating an \"interest-based nervous system\" where boring or unclear tasks feel impossible to start — even when the consequences of not starting are severe. The standard advice is to \"shrink the first step\" — make it so small your brain doesn't feel threatened. But that assumes you can identify the first step. When you return to a project after hours or days away, the first step is buried under reconstruction: Where was I? What files were open? What was the decision I made last time?\n\nHeyStax eliminates that reconstruction entirely. Each Stax has a Start Page with a concrete next action — not \"work on the report\" but \"add the Q3 comparison table to slide 7.\" When your brain can't generate a start signal, the Stax provides one. Open the Stax, see the action, do the action. The five-minute rule becomes effortless when you don't spend four of those five minutes remembering what to do. Hey — HeyStax's quick capture command — lets you drop the next action into any Stax from wherever you are, so your future self always has a clear entry point waiting.",
     staxPattern:
       '"Q3 Report – Slide Deck" with Start Page: "Add Q3 comparison table to slide 7"',
-    seoTitle: "ADHD Task Initiation Help | HeyStax",
+    seoTitle: "ADHD Task Initiation Help",
     metaDescription:
-      "Can't start the task even though you know what to do? HeyStax gives your ADHD brain a concrete next action every time you open a project — no reconstruction required.",
+      "Give a hard-to-start task one visible next action in a named browser workspace so you can pick it up again.",
     keywords: [
       "ADHD task initiation",
       "ADHD can't start tasks",
@@ -2882,9 +2882,9 @@ export const useCases: UseCase[] = [
       "A Harvard Business Review study found the average knowledge worker toggles between applications 1,200 times per day, losing roughly five working weeks per year to reorientation alone. For neurotypical brains, that's bad. For ADHD brains, it's devastating. ADHD already taxes executive function — attention regulation, working memory, inhibitory control — and every context switch demands more of the same depleted resources. Each transition is a micro-decision: stop this, start that, reload the mental model, find the right tabs, remember the last decision. Neurotypical brains handle these transitions semi-automatically. ADHD brains treat each one as a brand new cognitive event.\n\nThe result is a double tax: the universal context-switching cost that everyone pays, plus the ADHD-specific reconstruction cost of re-entering a mental state your working memory already dropped. The research from FocusBear notes that ADHD brains can lose up to 40% of productive capacity to switching costs alone. This isn't a focus problem — it's an infrastructure problem. Your brain needs external scaffolding to make transitions cheap.\n\nHeyStax makes context switching nearly free. Each project is a named Stax with saved tabs, notes, and a next action. Switching projects means closing one Stax and opening another — a ten-second operation that preserves full context on both sides. No hunting for tabs, no rebuilding mental models, no lost decisions. The 40% tax drops to almost zero because the reconstruction happens in your browser, not your brain. For ADHD professionals juggling multiple projects, clients, or roles, this isn't a nice-to-have — it's the difference between burning out by Wednesday and sustaining flow all week.",
     staxPattern:
       '"Client A – Strategy Deck" / "Client B – Data Migration" / "Internal – Sprint Planning"',
-    seoTitle: "ADHD Context Switching Solution | HeyStax",
+    seoTitle: "ADHD Context Switching Solution",
     metaDescription:
-      "ADHD brains lose up to 40% of productive time to context switching. HeyStax makes project transitions nearly free — close one Stax, open another, full context preserved.",
+      "Keep tabs, notes and next actions together by project so you have a place to resume after switching tasks.",
     keywords: [
       "ADHD context switching",
       "context switching cost ADHD",
@@ -2920,9 +2920,9 @@ export const useCases: UseCase[] = [
       "The ADHD project graveyard is practically a rite of passage. Each new idea arrives with a surge of dopamine — the brain lights up, you research obsessively, you set up the infrastructure, and you produce more in 48 hours than most people do in a week. Then the novelty wears off. The dopamine crashes. The thing that felt electric yesterday now feels like homework. You open the project, stare at it, close it, and open something new instead. As ADHD coach Dana Rayburn notes, the cycle is predictable: hyperfocus, distraction or burnout, abandonment.\n\nThe emotional toll compounds. Each abandoned project becomes evidence in the case your inner critic is building: you're unreliable, you never finish anything, why even start? Research from The Mini ADHD Coach shows that unfinished projects create visual clutter that acts as a permanent to-do list, adding background stress that makes starting the next thing even harder.\n\nHeyStax breaks the abandonment cycle in two ways. First, it makes re-entry free. When the dopamine returns — and it often does, unpredictably — opening the Stax puts you exactly where you left off. No setup cost, no reconstruction, no staring at a project you can't remember the state of. The Start Page says what to do next, and you do it. Second, HeyStax makes strategic pausing intentional. Instead of \"I abandoned this,\" it's \"I parked this Stax with a clear next action and I'll come back when I'm ready.\" The graveyard becomes a garage — projects on pause, not projects on death row. When you see six parked Stax with clear next actions, you stop feeling like a failure and start feeling like someone with a lot of interesting things in progress.",
     staxPattern:
       '"Podcast – Episode 3 Edit" (parked) / "Side Project – ClaimAlert MVP" (active) / "Workout Plan – Week 4" (parked)',
-    seoTitle: "ADHD Unfinished Projects Solution | HeyStax",
+    seoTitle: "ADHD Unfinished Projects Solution",
     metaDescription:
-      "Turn your ADHD project graveyard into a project garage. HeyStax lets you park and resume projects with zero setup cost — so the dopamine return finds a clear next action.",
+      "Park unfinished projects with their notes and next actions intact so you can return when the time is right.",
     keywords: [
       "ADHD unfinished projects",
       "ADHD project abandonment",
@@ -2958,9 +2958,9 @@ export const useCases: UseCase[] = [
       "In r/ADHD communities, this scenario appears constantly: a well-meaning manager says \"I trust you, don't bother updating me, just get it done.\" For a neurotypical employee, that's liberation. For someone with ADHD, it's a death sentence for productivity. External accountability isn't a crutch — it's a core part of how ADHD brains regulate attention and initiate tasks. Without check-in points, deadlines become abstract, tasks lose urgency, and the \"I'll do it later\" spiral begins.\n\nThe research is clear: ADHD brains operate on an interest-based nervous system, not an importance-based one. Urgency, novelty, and external pressure are the primary activation levers. Remove external accountability and you remove one of the three levers that actually work. Body doubling studies show that just having another person aware of your work dramatically improves task completion. The manager who says \"don't update me\" has unknowingly removed the scaffolding.\n\nHeyStax fills this gap without requiring your manager to change. Hey — the quick-capture command — lets you log next actions into any Stax from wherever you are. Each action becomes a self-accountability checkpoint: \"Sent draft to Sarah for review,\" \"Waiting on API key from DevOps,\" \"Next: add error handling to /login.\" The Attention Stax dashboard shows all your projects with their current next actions, creating a visual accountability board you can check every morning. You don't need your manager to ask \"where are you on this?\" — you can see the answer yourself. And when you do need to give an update, every Stax has a ready-made status trail. The structure lives in your tools, not in someone else's willingness to provide it.",
     staxPattern:
       '"Project Alpha – Backend" with Hey actions: "Sent draft to Sarah" → "Waiting on API key" → "Add error handling to /login"',
-    seoTitle: "ADHD External Accountability Tool | HeyStax",
+    seoTitle: "ADHD External Accountability Tool",
     metaDescription:
-      "Manager says 'don't update me' but your ADHD brain needs checkpoints? HeyStax Hey gives you self-accountability with logged next actions across every project.",
+      "Give yourself a visible record of commitments and checkpoints with named workspaces and next actions.",
     keywords: [
       "ADHD external accountability",
       "ADHD needs check-ins work",
@@ -2996,9 +2996,9 @@ export const useCases: UseCase[] = [
       "In ADHD communities, the story repeats with heartbreaking regularity: talented people who ace interviews, impress in early meetings, then crumble during the chaotic first weeks of a new role. Research by Dr. Russell Barkley shows employees with ADHD are 60% more likely to be fired and 30% more likely to have chronic employment issues. The reason isn't ability — it's the onboarding period, which demands maximum executive function at the exact moment you have the least structural support.\n\nNew job onboarding requires learning multiple new systems simultaneously, remembering names and org structures, absorbing unwritten norms, managing time without established routines, and performing well enough to survive the probation period. For ADHD brains, this is a perfect storm: working memory overload, no established patterns, zero autopilot, and the pressure of being watched. Four to five months in, many experience what researchers describe as a \"chemical switch\" — the novelty dopamine evaporates and forcing yourself through the day becomes agonizing.\n\nHeyStax gives you the scaffolding your new workplace won't. On day one, create a Stax for each major system you're learning: \"HR & Benefits Stax\" with enrollment pages, policy docs, and a checklist. \"Team Wiki Stax\" with the org chart, Slack channels, and meeting cadences. \"Daily Work Stax\" with the tools you'll use most, plus a Start Page listing your first concrete deliverables. Each Stax becomes a reloadable orientation kit. Instead of asking your manager the same question twice — a fast track to a bad impression — you open the Stax and the answer is right there. The Hey feature logs micro-progress throughout the day so you can show your manager a clear trail of what you've done and what's next, even when your brain feels like it's drowning.",
     staxPattern:
       '"New Job – HR & Benefits" / "New Job – Team Wiki & People" / "New Job – Daily Work" / "New Job – First 30 Days"',
-    seoTitle: "ADHD New Job Onboarding Survival Tool | HeyStax",
+    seoTitle: "ADHD New Job Onboarding Survival Tool",
     metaDescription:
-      "ADHD workers are 60% more likely to be fired. HeyStax turns chaotic new job onboarding into reloadable orientation kits with clear next actions for every system.",
+      "Build a browser workspace for a new job's systems, notes and next actions, so each onboarding task has a place to start.",
     keywords: [
       "ADHD new job onboarding",
       "ADHD fired from job",
@@ -3034,9 +3034,9 @@ export const useCases: UseCase[] = [
       "Time blindness is one of ADHD's most misunderstood symptoms. It's not that you're bad at managing time — it's that you literally cannot feel time passing. An hour feels like fifteen minutes when you're hyperfocused, and fifteen minutes feels like an hour when you're stuck. The result: you look up from your screen at 6 PM, genuinely shocked that nine hours have passed, unable to account for most of them. The evening panic sets in: \"Where is my life going, and why can I never seem to have enough time?\"\n\nThe standard advice — use a calendar, set timers, plan your day — assumes you can sense duration and urgency. For ADHD brains, calendars are abstract artifacts that exist in a different dimension. You set the timer, then forget it's running. You plan the day, then the plan evaporates by 10 AM. What you need isn't better planning — it's a system that makes time visible through your work itself.\n\nHeyStax creates a natural time log without requiring you to track anything manually. Each project is a Stax. Opening and closing Stax throughout the day creates a trail of what you worked on and when. The Attention Stax dashboard (Must / Should / Good / Meh) forces a daily triage that takes thirty seconds: what matters today? When you open the Must Stax and see \"Draft the proposal intro — just the first paragraph\" on the Start Page, you work on that instead of falling into a three-hour research rabbit hole. At the end of the day, your Stax history shows you exactly where the time went. Not a vague sense of \"I was busy\" — a concrete record of projects touched, actions completed, and progress made. Time blindness doesn't disappear, but its damage does.",
     staxPattern:
       'Attention Stax: Must → "Proposal Draft" / Should → "Code Review" / Good → "Blog Post Research" / Meh → "Inbox Zero"',
-    seoTitle: "ADHD Time Blindness Productivity Tool | HeyStax",
+    seoTitle: "ADHD Time Blindness Productivity Tool",
     metaDescription:
-      "Can't feel time passing? HeyStax makes your workday visible with project-based context switching that creates a natural time trail — no manual tracking required.",
+      "Keep projects and their next actions visible as you move through a workday that feels hard to track.",
     keywords: [
       "ADHD time blindness",
       "ADHD where did the day go",
@@ -3072,9 +3072,9 @@ export const useCases: UseCase[] = [
       "ADHD decision paralysis sits at the intersection of three executive function deficits: working memory (can't hold all options in mind), flexible thinking (can't shift between evaluation criteria), and inhibitory control (can't dismiss low-priority options). The result is a freeze state that looks like procrastination but feels like drowning. You're not avoiding work — you're overwhelmed by the inability to choose between competing tasks. Studies show that when people face too many options, they're more likely to make no decision at all. For ADHD brains, \"too many\" can be as few as three.\n\nThe inner experience is exhausting. You spend the entire day in mental gymnastics — weighing tasks, second-guessing, starting one thing then switching to another because maybe that's more important. By evening, you're mentally drained despite producing almost nothing. The shame compounds: \"I had the whole day and I did nothing.\" The Mini ADHD Coach describes three overlapping types: mental paralysis (too many thoughts), task paralysis (can't start what you've chosen), and choice paralysis (can't choose what to start).\n\nHeyStax attacks choice paralysis directly through the Attention Stax system. The Must / Should / Good / Meh framework pre-decides priority for you. During a calm moment — maybe Sunday evening or first thing Monday — you drag your Stax into lanes. \"Must\" gets the client deadline. \"Should\" gets the code review. \"Good\" gets the blog post. \"Meh\" gets inbox maintenance. Now when Monday morning hits and your brain freezes, you don't decide anything. You open the first Stax in the Must lane. The Start Page tells you what to do. Decision eliminated. Action begins. The framework works because it separates the deciding from the doing — you triage when you have clarity, and execute when you don't.",
     staxPattern:
       'Must → "Client Deadline – Final Deliverable" / Should → "Code Review – PR #47" / Good → "Blog Post Draft" / Meh → "Email & Admin"',
-    seoTitle: "ADHD Decision Paralysis Tool | HeyStax",
+    seoTitle: "ADHD Decision Paralysis Tool",
     metaDescription:
-      "Can't decide what to work on? HeyStax Attention Stax pre-sorts your projects into Must/Should/Good/Meh — so your frozen brain just opens the first Stax and starts.",
+      "Use the HeyStax Attention view to see your workspaces and choose a next action when you are unsure where to start.",
     keywords: [
       "ADHD decision paralysis",
       "ADHD choice overload",
@@ -3110,9 +3110,9 @@ export const useCases: UseCase[] = [
       "Remote work is a double-edged sword for ADHD brains. The quiet is welcome. The flexibility is lifesaving. But the structure — the ambient accountability of coworkers, the commute that signals \"work starts now,\" the meeting cadences that break the day into blocks — all of that disappears. Research from Mental Health America and ADDitude Magazine consistently finds that ADHD remote workers struggle most with self-regulation: starting work, staying on task, knowing when to stop, and separating \"work brain\" from \"home brain.\"\n\nThe paradox is brutal: 64% of ADHD employees rank schedule flexibility as their most valued workplace benefit, yet remote workers with ADHD report finding daily tasks 17% more challenging than on-site peers. Without physical separation between work and home, many adults with ADHD find themselves either unable to start work or unable to stop. One common pattern: working from 7 AM until 10 PM because the computer is always there and you \"should always be working.\" Another: lying on the couch unable to open the laptop despite mounting deadlines.\n\nHeyStax recreates the structural scaffolding that the office provided. Morning ritual: open the Attention Stax dashboard, spend thirty seconds dragging projects into Must / Should / Good / Meh. That's your daily plan — the commute replacement. During the day, each project lives in its own Stax. Opening a Stax is clocking into that project. Closing it is clocking out. The physical act of switching Stax creates artificial boundaries your home environment doesn't provide. At the end of the day, closing all Stax is your commute home — a signal to your brain that work is done. The structure lives in the tool, not in the environment, so it follows you whether you're at your desk, the kitchen table, or a coffee shop.",
     staxPattern:
       'Morning: Open Attention Stax → Drag into lanes. Workday: Open/close project Stax. Evening: Close all Stax = "commute home."',
-    seoTitle: "ADHD Remote Work Structure Tool | HeyStax",
+    seoTitle: "ADHD Remote Work Structure Tool",
     metaDescription:
-      "Lost the office structure your ADHD brain depended on? HeyStax recreates daily scaffolding with project-based context switching and a 30-second morning triage.",
+      "Set up a morning check-in and one browser workspace per project to give remote work a little more structure.",
     keywords: [
       "ADHD remote work",
       "ADHD work from home structure",
@@ -3148,9 +3148,9 @@ export const useCases: UseCase[] = [
       "Freelancing attracts ADHD brains for good reason: novelty, autonomy, variety, and pressure-driven deadlines. But the same condition that makes you brilliant in a deadline sprint makes you terrible at everything between sprints. Without a boss, meetings, or team accountability, tasks drift. Invoices go unsent. Client emails sit unanswered. That proposal you promised \"by Friday\" is now ten days late and you're avoiding the client entirely because the shame of being late makes it harder to start.\n\nADHD coach and freelancer communities describe a common death spiral: miss a deadline → feel shame → avoid the client → deadline gets later → shame intensifies → avoid harder. Going freelance can be a \"tipping point\" for ADHD diagnosis — where struggles that were partially buffered by office structure become catastrophically visible. The freelancer with ADHD isn't less talented. They're operating without the scaffolding that neurotypical work environments provide by default.\n\nHeyStax gives freelancers the client management infrastructure their brain can't build alone. Each client gets a Stax: the project brief, communication threads, deliverable docs, and — critically — a Start Page with the current deadline and next concrete action. The Attention Stax dashboard shows all clients in priority lanes. When you open the dashboard Monday morning, you see: Must → \"Acme Corp: deliver wireframes by Wednesday\" / Should → \"Bloom Studio: first draft review\" / Good → \"Personal site redesign.\" The Hey command lets you log progress from anywhere: \"Hey Acme Corp: sent wireframes for review.\" Every client has a visible status trail, so when you do check in, you have something concrete to share instead of a vague \"still working on it.\" The structure doesn't require willpower — it requires opening the dashboard.",
     staxPattern:
       '"Acme Corp – Wireframes" / "Bloom Studio – Brand Guidelines" / "Personal – Site Redesign"',
-    seoTitle: "ADHD Freelancer Deadline Tool | HeyStax",
+    seoTitle: "ADHD Freelancer Deadline Tool",
     metaDescription:
-      "ADHD freelancer missing deadlines? HeyStax gives each client a Stax with next actions and deadlines visible on the Attention dashboard — structure without a boss.",
+      "Give each freelance client a workspace with its deadlines, current work and next action in view.",
     keywords: [
       "ADHD freelancer productivity",
       "ADHD self-employed deadlines",
@@ -3186,9 +3186,9 @@ export const useCases: UseCase[] = [
       "College is an ADHD minefield. Every assignment triggers multiple paralysis types simultaneously: decision paralysis (which source to use?), task paralysis (how to start the introduction?), and time paralysis (it's due in 14 days so it doesn't feel real). Research from Riveta Labs shows that school creates the perfect storm of ADHD triggers: multi-subject decision paralysis, long-term project overwhelm, and unclear instructions that leave the first step ambiguous.\n\nThe browser makes it worse. A research session for one essay spawns forty tabs: journal articles, Wikipedia rabbit holes, that one blog post that seemed relevant, three YouTube explainers, and the assignment brief buried somewhere in the middle. By the time you've \"researched enough,\" you're exhausted from managing tabs and can't remember which sources actually support your argument. The essay sits blank while the tab bar overflows.\n\nHeyStax turns research chaos into an actionable workspace. Create a Stax for each assignment: \"Psych 301 – Memory & Learning Essay.\" Save the assignment brief, your three best sources, the citation generator, and the doc you're writing in. The Start Page says: \"Thesis: spaced repetition outperforms cramming. Next action: write the introduction paragraph using the Smith 2024 study.\" Close all other tabs. Your sixty-tab research nightmare becomes a focused five-tab workspace with a clear first sentence to write. When you need to switch to another class, close this Stax and open \"Bio 210 – Lab Report.\" Neither assignment loses context. Neither bleeds tabs into the other. You stop drowning in research and start writing — because the Stax removed every obstacle between you and the first sentence.",
     staxPattern:
       '"Psych 301 – Memory Essay" / "Bio 210 – Lab Report" / "CS 150 – Project Milestone 2"',
-    seoTitle: "ADHD Student Assignment Help Tool | HeyStax",
+    seoTitle: "ADHD Student Assignment Help Tool",
     metaDescription:
-      "ADHD student can't start the assignment? HeyStax turns research tab chaos into a focused workspace with a clear first action — write the sentence, not manage the tabs.",
+      "Give an assignment a workspace with research links, the working draft and one next action you can start with.",
     keywords: [
       "ADHD student productivity",
       "ADHD college assignment help",
@@ -3224,9 +3224,9 @@ export const useCases: UseCase[] = [
       "Between 2 PM and 4 PM, adults on ADHD stimulant medication often experience what clinicians call \"medication rebound\" — a sudden return of symptoms, sometimes worse than baseline, as the drug's dopamine boost fades. Cleveland Clinic describes it as a \"full-blown crash\" that affects attention, productivity, and emotional regulation. Dr. William Dodson notes that almost all stimulant side effects occur when blood levels rise or fall — and the afternoon crash is the sharpest fall of the day.\n\nThe practical impact: your morning was productive. You crushed three tasks, wrote clear emails, stayed focused. Then 2 PM arrives and your brain turns to static. You stare at the screen, start five things, finish none, get irritable, and by 4 PM you're convinced you're a fraud who only works half a day. The gap between morning-you and afternoon-you feels like two different people.\n\nHeyStax lets you design your day around the cliff instead of pretending it doesn't exist. Morning strategy: use your peak medication hours for Must Stax — the cognitively demanding work that requires full executive function. Triage the Attention Stax dashboard during morning clarity. Afternoon strategy: when the crash hits, switch to Good or Meh Stax — low-cognitive-load tasks like email triage, light code review, or reading. The key insight: each Stax has a Start Page calibrated to the energy level it requires. Your morning Must Stax says \"Write the technical spec introduction.\" Your afternoon Meh Stax says \"Reply to three emails — just replies, no new threads.\" You're still working through the crash, but the work matches your available capacity. Focus Mode — the full-screen single-action view — is especially powerful during the crash: one action, large text, nothing else. Even a depleted brain can do one thing at a time.",
     staxPattern:
       'Morning Must → "Technical Spec – Write Intro" / Afternoon Good → "Email Replies – 3 Responses" / Focus Mode for single actions',
-    seoTitle: "ADHD Medication Crash Productivity Tool | HeyStax",
+    seoTitle: "ADHD Medication Crash Productivity Tool",
     metaDescription:
-      "ADHD meds wear off at 2 PM and focus crashes? HeyStax helps you design your workday around the cliff — deep work in the morning, low-load Stax in the afternoon.",
+      "Organise your workspaces by effort so you can return to a lighter task when your focus changes in the afternoon.",
     keywords: [
       "ADHD medication crash",
       "ADHD afternoon productivity",
@@ -3262,9 +3262,9 @@ export const useCases: UseCase[] = [
       "A complex feature article isn't a solo act. You have runners in the field gathering quotes and filing raw copy into shared Google Docs. A photographer is uploading images to a shared drive. Your editor is making live structural changes to the master draft. A fact-checker needs access to original sources. And you — the lead writer — are trying to synthesize everything into a coherent narrative while the tabs multiply. By noon you have the master doc, three runner docs, a source spreadsheet, the photo folder, the CMS backend, Slack threads with your editor, and a half-dozen reference articles all open in one chaotic browser window.\n\nThe worst part isn't the volume — it's the context loss. You switch to check a runner's doc, then can't find the master draft. You open Slack to reply to your editor, then lose the source spreadsheet. Every interruption costs minutes of reconstruction, and in a newsroom with a 4 PM deadline, those minutes are lethal. Research shows journalists are most productive with around four focused tabs, but the reality of multi-contributor work demands dozens.\n\nHeyStax turns the chaos into a structured editorial workflow. Create a Stax for the article itself: master doc, style guide, CMS page, and your editor's Slack thread. That's your writing environment. Create a second Stax for contributor inputs: runner docs, the photo folder, source spreadsheet, and fact-check notes. The Start Page on the main Stax tracks the status of every moving piece: \"Runner 1: quotes filed, awaiting integration\" / \"Photos: 8 received, 3 selected\" / \"Fact-check: pending on paragraphs 4-6.\" Use Hey to log progress from either Stax without switching: \"Hey Feature Stax: integrated Runner 2 quotes into section 3.\" At any point, you can see exactly what's done, what's pending, and whose input you're waiting on. When your editor asks \"where are we?\" you don't scramble — you open the Stax and read the trail.",
     staxPattern:
       '"Feature: Housing Crisis – Writing" / "Feature: Housing Crisis – Contributor Inputs"',
-    seoTitle: "Journalist Multi-Contributor Article Tool | HeyStax",
+    seoTitle: "Journalist Multi-Contributor Article Tool",
     metaDescription:
-      "Managing a feature with runners, editors, and shared docs? HeyStax organizes contributor inputs and writing into separate workspaces with visible status trails.",
+      "Keep contributor links, shared documents and draft status visible in separate workspaces for a collaborative feature.",
     keywords: [
       "journalist browser workspace",
       "newsroom collaboration tool",
@@ -3300,9 +3300,9 @@ export const useCases: UseCase[] = [
       "A viral Reddit post on r/ADHD documented one person's 500-day journey through 36 productivity apps — routine-setters, to-do lists, habit trackers, health apps, and productivity suites. The conclusion resonated with thousands: most apps are designed for neurotypical brains, require too much manual input, and create \"productivity theater\" — the appearance of getting organized without actually helping you do the work. Streaks, gamification, and dopamine-hit animations keep you opening the app but don't address the core ADHD challenge: getting into and staying in the actual work.\n\nThe fundamental problem with most productivity apps for ADHD is they exist outside your workflow. You have to leave the thing you're doing, open the app, update your status, then navigate back. For a brain that struggles with task switching, this is asking for trouble. Every context switch is a risk of never coming back. And the apps that do stay in your browser — bookmark managers, tab savers — solve the wrong problem. They organize tabs without preserving context, next actions, or the cognitive state you need to resume work.\n\nHeyStax is different because it lives where you already work — the browser. It doesn't ask you to maintain a separate system. Your Stax IS your workspace: the tabs, the notes, the next action, all saved together. There's no manual sync between your todo app and your browser. There's no context switch to update a dashboard. When you open a Stax, you're immediately in the work — not in a meta-layer about the work. The Attention Stax dashboard (Must / Should / Good / Meh) is the only triage layer, and it takes thirty seconds. Hey captures next actions from wherever you are without leaving the current surface. The goal isn't to be another productivity app you abandon in two weeks. The goal is to make your browser itself the productivity system — so there's nothing to abandon because you never leave it.",
     staxPattern:
       'Not another app — your browser IS the system. Stax = tabs + next actions + notes, saved where you already work.',
-    seoTitle: "ADHD Productivity App Alternative | HeyStax",
+    seoTitle: "ADHD Productivity App Alternative",
     metaDescription:
-      "Tried 36 productivity apps and none stuck? HeyStax works inside your browser — no separate system to maintain, no context switching to update, no app to abandon.",
+      "Organise project tabs and next actions in your browser when you want fewer tools to maintain.",
     keywords: [
       "ADHD productivity app fatigue",
       "best productivity app ADHD",
