@@ -206,3 +206,7 @@ export { post as p202 } from "./skills-must-pass-the-journey";
 export { post as p203 } from "./hire-roles-not-bots";
 export { post as p204 } from "./persisted-intent-roles-that-run-every-night";
 export { post as p205 } from "./enrich-layer-ai-writing-tools-lack";
+export { post as p206 } from "./content-intelligence";
+export { post as p207 } from "./test-the-supervisors-blind-spots";
+export { post as p208 } from "./prove-the-check-can-fail";
+export { post as p209 } from "./keep-the-fix-small";
