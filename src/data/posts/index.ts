@@ -210,3 +210,4 @@ export { post as p206 } from "./content-intelligence";
 export { post as p207 } from "./test-the-supervisors-blind-spots";
 export { post as p208 } from "./prove-the-check-can-fail";
 export { post as p209 } from "./keep-the-fix-small";
+export { post as p210 } from "./cancelled-is-not-cleaned-up";
