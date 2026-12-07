@@ -212,3 +212,4 @@ export { post as p208 } from "./prove-the-check-can-fail";
 export { post as p209 } from "./keep-the-fix-small";
 export { post as p210 } from "./cancelled-is-not-cleaned-up";
 export { post as p211 } from "./test-the-workday-not-the-task";
+export { post as p212 } from "./the-model-retires-the-role-doesnt";
