@@ -214,3 +214,4 @@ export { post as p210 } from "./cancelled-is-not-cleaned-up";
 export { post as p211 } from "./test-the-workday-not-the-task";
 export { post as p212 } from "./keep-the-contract-loosen-the-method";
 export { post as p213 } from "./grade-the-work-at-the-stop-line";
+export { post as p214 } from "./the-rule-file-is-not-the-guardrail";
