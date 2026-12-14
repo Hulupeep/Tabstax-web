@@ -1,0 +1,116 @@
+{
+  "id": "ci-ie-v1-fidelity",
+  "card": "https://dash.heystax.ai/card/f27d1f4d-5c92-4e92-bfa2-54b49bbf6e0b",
+  "source_card": "https://dash.heystax.ai/card/b11f634e-db69-4a48-b4a5-ef244167aa58",
+  "title": "Infrastructure for expression",
+  "author": "Colm Byrne",
+  "status": "DRAFT. Do not publish.",
+  "rules": {
+    "FID-001": "The master article equals source 1/3, 2/3 and 3/3 concatenated in order, word for word: 0 words added, 0 removed.",
+    "FID-002": "Every sentence in LI-1..3 and X1..6 is an exact span of the source. Edits are selection, order and line breaks only: 0 words added.",
+    "FID-003": "No hook, transition, caption, CTA, hashtag, link or claim is added to any copy-ready file.",
+    "FID-004": "Spelling or grammar fixes only if plainly wrong, each listed in spelling_fixes. Current list: none.",
+    "FID-005": "Gated passages are not rewritten. Each gate is carried as an editorial note beside the passage, outside the copy-ready text.",
+    "FID-006": "Each X post is 280 characters or fewer."
+  },
+  "spelling_fixes": [],
+  "sources": [
+    { "file": "source/source-1.md", "comment": "6ef12db3", "label": "ARTICLE SOURCE 1/3" },
+    { "file": "source/source-2.md", "comment": "c48f5e47", "label": "ARTICLE SOURCE 2/3" },
+    { "file": "source/source-3.md", "comment": "f252a67f", "label": "ARTICLE SOURCE 3/3" }
+  ],
+  "derivatives": [
+    { "id": "LI-1", "file": "linkedin/li-1.txt", "channel": "linkedin" },
+    { "id": "LI-2", "file": "linkedin/li-2.txt", "channel": "linkedin" },
+    { "id": "LI-3", "file": "linkedin/li-3.txt", "channel": "linkedin" },
+    { "id": "X1", "file": "x/x-1.txt", "channel": "x" },
+    { "id": "X2", "file": "x/x-2.txt", "channel": "x" },
+    { "id": "X3", "file": "x/x-3.txt", "channel": "x" },
+    { "id": "X4", "file": "x/x-4.txt", "channel": "x" },
+    { "id": "X5", "file": "x/x-5.txt", "channel": "x" },
+    { "id": "X6", "file": "x/x-6.txt", "channel": "x" }
+  ],
+  "gates": [
+    {
+      "id": "G1",
+      "title": "HubDuck Sell automation is not established",
+      "note": "Source says HubDuck Sell nightly finds angles, builds, finds the users, emails them and builds TikTok, Instagram and LinkedIn content. No receipts show this end to end yet. Before release, each step needs a receipt from the Hubduck stax, or Colm deletes this passage (deletion is allowed). Not rewritten.",
+      "anchors": [
+        "And then, in addition, by its architecture",
+        "One example is HubDuck.",
+        "It finds out what that need is",
+        "At the same time, it builds content around that"
+      ]
+    },
+    {
+      "id": "G2",
+      "title": "Capability claim: verify against shipped features",
+      "note": "Check this against what HeyStax does today before release. The incident-response team is an example of a possible use, not a shipped deployment: label it as an example. Not rewritten.",
+      "anchors": [
+        "build entire ideas on its own",
+        "It could be used to manage an incident response team",
+        "I use it directly through ChatGPT",
+        "This is turned into what's called a card",
+        "It will put it on a website, write content about it"
+      ]
+    },
+    {
+      "id": "G3",
+      "title": "Pastor and the taxes software",
+      "note": "Confirm what Pastor does today. Confirm Colm is happy to name his taxes software in public (private stax rule). Not rewritten.",
+      "anchors": [
+        "This supports another product called Pastor",
+        "Right now, I'm using it to build software to help get my taxes done",
+        "or anything from your tax returns"
+      ]
+    },
+    {
+      "id": "G4",
+      "title": "Dan Nigro and Good Luck, Babe!",
+      "note": "Nigro produced and co-wrote Good Luck, Babe! (a Chappell Roan song). 'Almost shelved, shifted to a different key' is not confirmed: Songfacts says shelved then revisited (https://www.songfacts.com/facts/chappell-roan/good-luck-babe); a MusicRadar headline says the key was wrong (https://musicradar.com/artists/i-realised-the-key-was-wrong-it-was-like-this-puzzle-we-were-trying-to-piece-together-how-chappell-roans-good-luck-babe-went-from-album-cast-off-to-global-smash); another MusicRadar piece quotes Nigro saying the chorus was the problem. Colm hedged ('I think'). Ask Colm to keep, hedge or delete. Not rewritten; not used in any short post.",
+      "anchors": [
+        "Think about Dan Nigro",
+        "One of his songs, I think, Good Luck, Babe!"
+      ]
+    },
+    {
+      "id": "G5",
+      "title": "Thoreau reference: checked",
+      "note": "Real: Walden (1854), chapter 'Economy': 'The mass of men lead lives of quiet desperation.' Source wording is fine. Gould is named on the parent card but is not in Colm's text, so he is not added.",
+      "anchors": [
+        "That quiet desperation that Thoreau references."
+      ]
+    },
+    {
+      "id": "G6",
+      "title": "Opinion about a named person (Musk)",
+      "note": "An opinion about a named person with no quote. Colm should keep it on purpose; verify before release. Not rewritten; not used in any short post.",
+      "anchors": [
+        "This is what people like Musk and others talk about"
+      ]
+    },
+    {
+      "id": "G7",
+      "title": "Prediction, not fact",
+      "note": "Colm's prediction about the future. Present it as his prediction, not as a fact or a result. No words changed.",
+      "anchors": [
+        "This is the very near future.",
+        "It goes off to the side, like electricity.",
+        "And what will change is that your interaction",
+        "I think we're going to get to a post-doomscrolling point",
+        "That'll come with a generational shift",
+        "Human collaboration, even talking to strangers, becomes more valuable",
+        "That's how I think things will change"
+      ]
+    },
+    {
+      "id": "G8",
+      "title": "Personal lines",
+      "note": "Colm's own life (his children, his walks). His words, kept as written. Pastor archival is on card 444a23bb (@chatgpt).",
+      "anchors": [
+        "it is mine and my children's",
+        "how many times have I gone out for a walk"
+      ]
+    }
+  ]
+}
