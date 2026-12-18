@@ -219,3 +219,4 @@ export { post as p215 } from "./the-dashboard-is-not-the-capacity";
 export { post as p216 } from "./done-needs-a-waiting-room";
 export { post as p217 } from "./reversible-is-not-a-checkbox";
 export { post as p218 } from "./the-reviewer-needs-a-locked-drawer";
+export { post as p219 } from "./the-skill-ran-that-does-not-mean-it-helped";
