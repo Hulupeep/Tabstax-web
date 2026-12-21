@@ -1,0 +1,3 @@
+Say you told your assistant in chat, “Hold the email until I’ve read it.” Give a different assistant just the shared brief. Ask, “What needs my OK? Quote the line.”
+
+Easy to write a whole brief and leave the one “wait” in chat.
