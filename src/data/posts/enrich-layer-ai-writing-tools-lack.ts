@@ -36,7 +36,7 @@ export const post: BlogPost = {
     },
     {
       q: "Does a writing tool get to read my email?",
-      a: "No. The design returns a one-line claim or a short quote and an opaque reference, never message bodies, addresses, attachments or other people's details, and nothing you have not released. Every request and answer is logged.",
+      a: "No. The design returns a one-line claim or a short quote and an opaque reference, never message bodies, addresses, attachments or other people's details, and nothing you have not released. In the design, every request and answer is logged.",
     },
     {
       q: "Which assistants can capture a memory today?",
@@ -69,12 +69,13 @@ export const post: BlogPost = {
     "Proposals, not facts. Every link and every enrich candidate waits for you to confirm it.",
     "Nothing leaves unless you release it. Every query is logged: who asked, what came back, what you let out.",
     "## What works today",
-    "Capture works. HeyStax has a tool called `memory_capture`. An assistant connected to HeyStax saves your words exactly as said, as a private recollection, with the people, places and period in your words, plus anything worth following up.",
+    "Capturing a memory in chat works. HeyStax has a tool called `memory_capture`. An assistant connected to HeyStax saves your words exactly as said, as a private recollection, with the people, places and period in your words, plus anything worth following up.",
     "It was proven on 30 Nov 2026 with two real memories, caught mid-conversation, in Claude. ChatGPT has not been proven yet.",
     "The memory is never rewritten. Anything the assistant inferred is stored apart and marked provisional. The record says what HeyStax really received: text only. HeyStax holds no audio. The memory is private to you, and a collaborator sees it only if you choose.",
     "## What is not built yet",
     "Assistants capture when you tell them to. Noticing a memory on their own is not built.",
     "The linker that proposes connections each night is a written spec, not code.",
+    "Bringing in mail, letters, photos and receipts with their provenance is Pastor's archive work. It is being proved on one archive first, and you cannot use it yet.",
     "Enrich is a written spec too. Its first test is small on purpose: one manual query against one real archive, for one topic and one decade. If it turns up a real, dated detail the owner had forgotten, it is worth building. If it does not, we stop.",
     "And nobody has paid for any of this. The plan is to find someone who will before we build more.",
     "## How to start",
