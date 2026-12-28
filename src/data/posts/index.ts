@@ -224,3 +224,4 @@ export { post as p220 } from "./the-agent-is-busy-but-the-work-is-not-moving";
 export { post as p221 } from "./the-model-name-is-not-the-reliability-unit";
 export { post as p222 } from "./save-a-review-slot-for-the-quiet-failures";
 export { post as p223 } from "./write-down-what-would-let-work-resume";
+export { post as p224 } from "./before-the-agent-learns-a-lesson";
