@@ -228,3 +228,4 @@ export { post as p224 } from "./before-the-agent-learns-a-lesson";
 export { post as p225 } from "./the-backup-has-to-start";
 export { post as p226 } from "./keep-the-disagreement-in-the-record";
 export { post as p227 } from "./would-they-buy-it-again";
+export { post as p228 } from "./which-things-should-change-together";
